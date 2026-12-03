@@ -1,7 +1,7 @@
 #!/bin/bash
 # Revision round 1: E2 with the three large API models on 100 records (10 per subclass), five workflows.
 cd "$(dirname "$0")"
-PY=/c/Users/venka/.venvs/freqnadir/Scripts/python.exe
+PY=${PY:-python}   # set PY to your Python interpreter
 run_model () {
   for w in W2 W3 W2K W3K W1; do $PY -W ignore e2_llm.py $1 $w case14 2>>../notes/logs/api_err_e2_$1.log; done
 }
