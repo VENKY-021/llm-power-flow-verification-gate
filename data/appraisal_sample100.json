@@ -1,0 +1,4130 @@
+[
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7224089715",
+  "doi": "10.1142/s021819402750001x",
+  "title": "Cross-Domain Knowledge Retrieval Framework for Power Dispatching Based on Large Language Models and Hybrid Vector-Relational Databases",
+  "year": 2026,
+  "date": "2026-10-28",
+  "type": "article",
+  "venue": "International Journal of Software Engineering and Knowledge Engineering",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Knowledge / documents / QA",
+   "Markets / customers"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1142/s021819402750001x"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7220867623",
+  "doi": "10.1109/psgec70194.2026.11719172",
+  "title": "TSAC-RAG: Type- and Structure-Aware Constraint Retrieval for Question Answering over Power-System Standards",
+  "year": 2026,
+  "date": "2026-08-01",
+  "type": "conference-paper",
+  "venue": "Power System and Green Energy Conference (PSGEC)",
+  "venue_type": "conference",
+  "cites": 1,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/psgec70194.2026.11719172"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7169863245",
+  "doi": "10.1109/iccmt69755.2026.11608235",
+  "title": "A Multi-Source Knowledge Verification-Based Hallucination Mitigation Algorithm for Generative Writing Models",
+  "year": 2026,
+  "date": "2026-06-01",
+  "type": "conference-paper",
+  "venue": "International Conference on Computer and Multimedia Technology (ICCMT)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Fault diagnosis / protection",
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 9,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/iccmt69755.2026.11608235"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7161017503",
+  "doi": "10.1117/12.3108579",
+  "title": "A RAG and fine-tuned large-model-based intelligent code analysis method for 3D design software in power grid engineering",
+  "year": 2026,
+  "date": "2026-05-13",
+  "type": "conference-paper",
+  "venue": "IEEE Conference on Telecommunications, Optics and Computer Science (TOCS)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Planning / design",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 0,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 8,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1117/12.3108579"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214724333",
+  "doi": "10.48550/arxiv.2609.34492",
+  "title": "PowerBench: A Benchmark for Agentic Retrieval and Reasoning in Power Systems",
+  "year": 2026,
+  "date": "2026-09-28",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 1,
+  "n_auth": 8,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 2,
+   "limits": 1
+  },
+  "qsum": 8,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2609.34492",
+  "oa_landing": "https://arxiv.org/abs/2609.34492",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2609.34492"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214093460",
+  "doi": "10.1109/eicars71536.2026.11694445",
+  "title": "SCD-Net: A Deep Semantic Contrastive Defense Network Against Prompt Injection in Power Grid LLMs",
+  "year": 2026,
+  "date": "2026-08-01",
+  "type": "conference-paper",
+  "venue": "International Conference on Electronic Information, Computer and Aerospace Remote Sensing (EICARS)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Cybersecurity",
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 9,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/eicars71536.2026.11694445"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7223237340",
+  "doi": "10.5281/zenodo.23557886",
+  "title": "THE EL-RAKHAWI QUANTUM-SECURED AUTONOMOUS MATERIAL-ENERGY NEXUS (QSAME) An Integrated Architecture for Bidirectional Smart Grids, Meta-Material Radiative Cooling, Selective Ionic Extraction, and Decentralized AI Agent Identity",
+  "year": 2026,
+  "date": "2026-10-22",
+  "type": "book",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 1,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Cybersecurity",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 3,
+  "kind": "preprint",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.5281/zenodo.23557886",
+  "is_oa": true,
+  "link": "https://doi.org/10.5281/zenodo.23557886"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214029790",
+  "doi": "10.1109/icpsasia70813.2026.11692283",
+  "title": "Policy-Guided Retrieval-Augmented Generation for Low-Carbon Dispatch of Park-Level Source-Grid-Load-Storage Integrated Regions",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "IEEE/IAS Industrial and Commercial Power System Asia (I&CPS Asia)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 7,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Knowledge / documents / QA",
+   "EV / storage / microgrid"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 9,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/icpsasia70813.2026.11692283"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7170031950",
+  "doi": "10.1109/icesep70386.2026.11607917",
+  "title": "Research on Power Emergency Knowledge Question Answering Methods Based on LLM GraphRAG",
+  "year": 2026,
+  "date": "2026-06-01",
+  "type": "conference-paper",
+  "venue": "International Conference on Energy Systems and Electrical Power (ICESEP)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 4,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/icesep70386.2026.11607917"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7165183551",
+  "doi": "10.48550/arxiv.2606.18789",
+  "title": "PowerAgentBench-SS: A Benchmark for Agentic AI in Power System Steady-State Studies",
+  "year": 2026,
+  "date": "2026-06-17",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 12,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Planning / design"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 2,
+   "data": 2,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 11,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2606.18789",
+  "oa_landing": "https://arxiv.org/abs/2606.18789",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2606.18789"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7163698832",
+  "doi": "10.1002/9781394464272.ch3",
+  "title": "Generative AI for Hybrid Renewable Energy Systems (Solar–Wind–Hydro Integration)",
+  "year": 2026,
+  "date": "2026-06-05",
+  "type": "book-chapter",
+  "venue": "Wiley eBooks",
+  "venue_type": "ebook platform",
+  "cites": 0,
+  "n_auth": 1,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Other"
+  ],
+  "app": [
+   "Forecasting",
+   "Cybersecurity",
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [
+   "Renewable",
+   "Conventional / thermal / nuclear"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 3,
+  "kind": "other",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1002/9781394464272.ch3"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4400703072",
+  "doi": "10.48550/arxiv.2407.10022",
+  "title": "AtomAgents: Alloy design and discovery through physics-aware multi-modal multi-agent artificial intelligence",
+  "year": 2024,
+  "date": "2024-07-13",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 78,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Simulation / code generation",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 8,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2407.10022",
+  "oa_landing": "http://arxiv.org/abs/2407.10022",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2407.10022"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7161308430",
+  "doi": "10.1109/tpec67884.2026.11513063",
+  "title": "LLM-Based Electricity Theft Detection",
+  "year": 2026,
+  "date": "2026-02-09",
+  "type": "conference-paper",
+  "venue": "IEEE Texas Power and Energy Conference (TPEC)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Cybersecurity",
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 3,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "https://hdl.handle.net/11508/64964",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/tpec67884.2026.11513063"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7221577998",
+  "doi": "10.1109/ieeedata.2026.3742501",
+  "title": "Descriptor: LLM-Based Feature Engineering in Energy Systems Tool-Calling Dataset (AutoFEnergy)",
+  "year": 2026,
+  "date": "2026-01-01",
+  "type": "article",
+  "venue": "IEEE data descriptions.",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Planning / design",
+   "Markets / customers"
+  ],
+  "gen": [
+   "Renewable",
+   "Conventional / thermal / nuclear"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 1,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1109/ieeedata.2026.3742501",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/ieeedata.2026.3742501"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4415399994",
+  "doi": "10.1109/etfa65518.2025.11205530",
+  "title": "Safe reinforcement learning for ship energy management optimization with LLM-based reward shaping",
+  "year": 2025,
+  "date": "2025-09-09",
+  "type": "conference-paper",
+  "venue": "IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)",
+  "venue_type": "conference",
+  "cites": 2,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 3,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "https://research.aalto.fi/en/publications/f3a8b0cf-6e9d-4e9e-8829-7325b2b6e2e3",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/etfa65518.2025.11205530"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4409837660",
+  "doi": "10.36227/techrxiv.174568329.95744055/v1",
+  "title": "PowerCon: A Collaborative Framework Integrating LLM and Power AI for Interactive and Regulation-Compliant Day-Ahead Dispatch",
+  "year": 2025,
+  "date": "2025-04-26",
+  "type": "preprint",
+  "venue": "TechRxiv",
+  "venue_type": "repository",
+  "cites": 3,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 6,
+  "kind": "preprint",
+  "oa_pdf": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.174568329.95744055/v1",
+  "oa_landing": "https://doi.org/10.36227/techrxiv.174568329.95744055/v1",
+  "is_oa": true,
+  "link": "https://doi.org/10.36227/techrxiv.174568329.95744055/v1"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7163544719",
+  "doi": "10.21203/rs.3.rs-9903418/v1",
+  "title": "A Zero-Trust Agentic AI Methodology for Cyber-Resilient Energy Market Clearing under Residual Cyber Contamination and Dynamic Uncertainty",
+  "year": 2026,
+  "date": "2026-06-04",
+  "type": "preprint",
+  "venue": "Research Square",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic"
+  ],
+  "app": [
+   "Cybersecurity",
+   "Operation / dispatch / OPF",
+   "Markets / customers"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 12,
+  "kind": "preprint",
+  "oa_pdf": "https://www.researchsquare.com/article/rs-9903418/latest.pdf",
+  "oa_landing": "https://doi.org/10.21203/rs.3.rs-9903418/v1",
+  "is_oa": true,
+  "link": "https://doi.org/10.21203/rs.3.rs-9903418/v1"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214150958",
+  "doi": "10.1109/pesgm58988.2026.11693376",
+  "title": "Intelligent Coordinated Scheduling of Mobile Energy Storage Systems for Power Grid Operation Driven by Large Language Models",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "IEEE Power Engineering Society General Meeting",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Knowledge / documents / QA",
+   "EV / storage / microgrid"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 1,
+   "limits": 1
+  },
+  "qsum": 8,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/pesgm58988.2026.11693376"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7204240526",
+  "doi": "10.1109/ecnct70535.2026.11661425",
+  "title": "Domain Ontology-Anchored Experience Memory Mechanism for Power System AI Agent",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "International Conference on Electronics and Communication, Network and Computer Technology (ECNCT)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 4,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/ecnct70535.2026.11661425"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7225098655",
+  "doi": "10.1109/appeec67771.2026.11750166",
+  "title": "Agentic LLM-Assisted Deep Reinforcement Learning for Voltage Regulation of Active Distribution Networks",
+  "year": 2026,
+  "date": "2026-08-01",
+  "type": "conference-paper",
+  "venue": "Asia-Pacific Power and Energy Engineering Conference (APPEEC)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 8,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/appeec67771.2026.11750166"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214011080",
+  "doi": "10.1109/icpsasia70813.2026.11692046",
+  "title": "Transmission Line Icing Prediction Based on Autoregressive Inference of Large Language Models",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "IEEE/IAS Industrial and Commercial Power System Asia (I&CPS Asia)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Planning / design"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 1,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 8,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/icpsasia70813.2026.11692046"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4415797799",
+  "doi": "10.52202/079017-1464",
+  "title": "FlowLLM: Flow Matching for Material Generation with Large Language Models as Base Distributions",
+  "year": 2024,
+  "date": "2024-01-01",
+  "type": "conference-paper",
+  "venue": "neural information processing systems",
+  "venue_type": "conference",
+  "cites": 98,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Planning / design"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 3,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.52202/079017-1464",
+  "is_oa": true,
+  "link": "https://doi.org/10.52202/079017-1464"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7131285303",
+  "doi": "10.1109/ic-nidc67200.2025.11390419",
+  "title": "Large Language Model Enhancement Through Multi-Domain Knowledge Integration and Semantic Retrieval in Power Systems",
+  "year": 2025,
+  "date": "2025-11-07",
+  "type": "conference-paper",
+  "venue": "IEEE International Conference on Network Infrastructure and Digital Content (IC-NIDC)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Simulation / code generation",
+   "Knowledge / documents / QA",
+   "Markets / customers"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/ic-nidc67200.2025.11390419"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7133673698",
+  "doi": "10.1109/eiecc67963.2025.11409479",
+  "title": "A Consistency-Oriented Verification Framework for Reliable Power Industry LLMs",
+  "year": 2025,
+  "date": "2025-12-26",
+  "type": "conference-paper",
+  "venue": "International Conference on Electronic Information Engineering and Computer Communication (EIECC)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Cybersecurity",
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 2,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 11,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/eiecc67963.2025.11409479"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4415744974",
+  "doi": "10.1109/zpec67225.2025.11212976",
+  "title": "Parameter-Efficient Language Model for BOM Classification in Automated Power Electronics Design",
+  "year": 2025,
+  "date": "2025-08-23",
+  "type": "conference-paper",
+  "venue": "International Zhejiang Power Electronics Conference (ZPEC)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Planning / design",
+   "Knowledge / documents / QA",
+   "Markets / customers",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 2,
+   "data": 2,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 4,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/zpec67225.2025.11212976"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7213371991",
+  "doi": "10.48550/arxiv.2609.13805",
+  "title": "LLM-Enhanced Multi-Agent Reinforcement Learning for Unified Electric Vehicles-Charging Station-Grid Optimization in Public Charging Systems",
+  "year": 2026,
+  "date": "2026-09-12",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Markets / customers",
+   "EV / storage / microgrid"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 9,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2609.13805",
+  "oa_landing": "https://arxiv.org/abs/2609.13805",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2609.13805"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7139283991",
+  "doi": "",
+  "title": "Green Foreign Direct Investment is flowing far beyond renewables: a taxonomy-guided LLM analysis",
+  "year": 2026,
+  "date": "2026-03-01",
+  "type": "report",
+  "venue": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science)",
+  "venue_type": "repository",
+  "cites": 1,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Other"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 1,
+  "kind": "preprint",
+  "oa_pdf": "https://researchonline.lse.ac.uk/id/eprint/137671/7/Paper_56.pdf",
+  "oa_landing": "https://researchonline.lse.ac.uk/id/eprint/137671/",
+  "is_oa": true,
+  "link": "https://researchonline.lse.ac.uk/id/eprint/137671/"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7161267311",
+  "doi": "10.1109/tpec67884.2026.11513194",
+  "title": "Testing Fine-Tuned Large Language Models for Power System Analysis",
+  "year": 2026,
+  "date": "2026-02-09",
+  "type": "conference-paper",
+  "venue": "IEEE Texas Power and Energy Conference (TPEC)",
+  "venue_type": "conference",
+  "cites": 1,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 6,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/tpec67884.2026.11513194"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7235395985",
+  "doi": "10.48550/arxiv.2611.20026",
+  "title": "The Grid's Own Language: A Common Information Model Layer for LLM Grid Assistants",
+  "year": 2026,
+  "date": "2026-11-15",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 1,
+   "limits": 0
+  },
+  "qsum": 8,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2611.20026",
+  "oa_landing": "https://arxiv.org/abs/2611.20026",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2611.20026"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7213348985",
+  "doi": "10.3233/atde260957",
+  "title": "Intelligent Question-and-Answer System for Power Load Characteristic Mining Based on Large Language Model",
+  "year": 2026,
+  "date": "2026-09-15",
+  "type": "book-chapter",
+  "venue": "Advances in transdisciplinary engineering",
+  "venue_type": "book series",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 6,
+  "kind": "other",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.3233/atde260957",
+  "is_oa": true,
+  "link": "https://doi.org/10.3233/atde260957"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4416715856",
+  "doi": "10.1016/j.egyai.2025.100651",
+  "title": "MVLFLM: A parameter-efficient large language model framework for cross-domain multi-voltage load forecasting in smart grids",
+  "year": 2025,
+  "date": "2025-11-25",
+  "type": "article",
+  "venue": "Energy and AI",
+  "venue_type": "journal",
+  "cites": 6,
+  "n_auth": 10,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA",
+   "Markets / customers"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 1,
+   "method": 2,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 1,
+   "limits": 1
+  },
+  "qsum": 9,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1016/j.egyai.2025.100651",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.egyai.2025.100651"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7130383975",
+  "doi": "10.1109/iccbdai66607.2025.11388075",
+  "title": "NPE-DMAS: Nuclear Power Engineering Digital Assistance System Based on LLM-RAG",
+  "year": 2025,
+  "date": "2025-11-21",
+  "type": "conference-paper",
+  "venue": "International Conference on Computer, Big Data and Artificial Intelligence (ICCBD+AI)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Conventional / thermal / nuclear"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 8,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/iccbdai66607.2025.11388075"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4413104877",
+  "doi": "10.1109/tce.2025.3597357",
+  "title": "Enhancing Privacy in Generative AI-Enabled Consumer Electronics Using Homomorphic Encryption and Federated Learning",
+  "year": 2025,
+  "date": "2025-08-01",
+  "type": "article",
+  "venue": "IEEE Transactions on Consumer Electronics",
+  "venue_type": "journal",
+  "cites": 10,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Other"
+  ],
+  "app": [
+   "Markets / customers"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 9,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/tce.2025.3597357"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7167022100",
+  "doi": "10.3390/su18136730",
+  "title": "Forecasting U.S. Renewable Energy Consumption Using Advanced Machine Learning, Deep Learning, and Time-Series Foundation Models: A Monthly Multisector Benchmarking and Planning Analysis",
+  "year": 2026,
+  "date": "2026-07-02",
+  "type": "article",
+  "venue": "Sustainability",
+  "venue_type": "journal",
+  "cites": 1,
+  "n_auth": 1,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Fault diagnosis / protection",
+   "Planning / design",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [
+   "Renewable",
+   "Conventional / thermal / nuclear"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 2,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 12,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.3390/su18136730",
+  "is_oa": true,
+  "link": "https://doi.org/10.3390/su18136730"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7116970030",
+  "doi": "10.1109/pset66242.2025.11296549",
+  "title": "Applying Fine-tuned Large Language Model to Distribution System State Estimation",
+  "year": 2025,
+  "date": "2025-08-04",
+  "type": "conference-paper",
+  "venue": "International Conference on Power Systems and Electrical Technology (PSET)",
+  "venue_type": "conference",
+  "cites": 1,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 8,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/pset66242.2025.11296549"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7124157559",
+  "doi": "10.1109/access.2026.3654529",
+  "title": "Agentic AI in Wind Energy Systems: Multi-Agent Architectures for Optimization and Resilience",
+  "year": 2026,
+  "date": "2026-01-01",
+  "type": "article",
+  "venue": "IEEE Access",
+  "venue_type": "journal",
+  "cites": 20,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic"
+  ],
+  "app": [
+   "Forecasting",
+   "Cybersecurity",
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA",
+   "Markets / customers"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 7,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1109/access.2026.3654529",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/access.2026.3654529"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4399795067",
+  "doi": "10.48550/arxiv.2406.11336",
+  "title": "A General Framework for Load Forecasting based on Pre-trained Large Language Model",
+  "year": 2024,
+  "date": "2024-06-17",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 23,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Planning / design",
+   "Markets / customers"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 10,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2406.11336",
+  "oa_landing": "http://arxiv.org/abs/2406.11336",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2406.11336"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4416360869",
+  "doi": "10.48550/arxiv.2511.12916",
+  "title": "Fault2Flow: An AlphaEvolve-Optimized Human-in-the-Loop Multi-Agent System for Fault-to-Workflow Automation",
+  "year": 2025,
+  "date": "2025-11-17",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 3,
+  "n_auth": 8,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Operation / dispatch / OPF",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 6,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2511.12916",
+  "oa_landing": "http://arxiv.org/abs/2511.12916",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2511.12916"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7204553115",
+  "doi": "10.4108/ew.13792",
+  "title": "Computational methods for optimizing operational strategies of energy storage systems based on generative artificial intelligence",
+  "year": 2026,
+  "date": "2026-08-28",
+  "type": "article",
+  "venue": "EAI Endorsed Transactions on Energy Web",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Markets / customers",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 6,
+  "kind": "journal",
+  "oa_pdf": "https://publications.eai.eu/index.php/ew/article/download/13792/4311",
+  "oa_landing": "https://doi.org/10.4108/ew.13792",
+  "is_oa": true,
+  "link": "https://doi.org/10.4108/ew.13792"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4416656802",
+  "doi": "10.1177/18724981251397519",
+  "title": "A study on intelligent anomaly detection in multi-source data using large-scale language models",
+  "year": 2025,
+  "date": "2025-11-25",
+  "type": "article",
+  "venue": "Intelligent Decision Technologies",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Cybersecurity",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 8,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1177/18724981251397519"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7134932362",
+  "doi": "10.1063/5.0314440",
+  "title": "Data–model hybrid hierarchical scheduling for grid-connected PEM green hydrogen production in multi-energy systems with LLM-aided coordination",
+  "year": 2026,
+  "date": "2026-03-01",
+  "type": "article",
+  "venue": "Journal of Renewable and Sustainable Energy",
+  "venue_type": "journal",
+  "cites": 14,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Fault diagnosis / protection",
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Markets / customers"
+  ],
+  "gen": [
+   "Renewable",
+   "Conventional / thermal / nuclear"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 8,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1063/5.0314440"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7167850020",
+  "doi": "10.1016/j.egyai.2026.100828",
+  "title": "An open-weight Large Language Model agent for condition monitoring and predictive maintenance in wind energy systems",
+  "year": 2026,
+  "date": "2026-07-09",
+  "type": "article",
+  "venue": "Energy and AI",
+  "venue_type": "journal",
+  "cites": 3,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Fault diagnosis / protection",
+   "Cybersecurity",
+   "Operation / dispatch / OPF",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 0,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 10,
+  "kind": "journal",
+  "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S2666546826001540/pdf",
+  "oa_landing": "https://doi.org/10.1016/j.egyai.2026.100828",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.egyai.2026.100828"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7161637287",
+  "doi": "10.1049/ell2.70612",
+  "title": "Parameter‐Efficient Adaptation of GPT‐Style Foundation Models for Power Grid Load Forecasting",
+  "year": 2026,
+  "date": "2026-01-01",
+  "type": "article",
+  "venue": "Electronics Letters",
+  "venue_type": "journal",
+  "cites": 2,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1049/ell2.70612",
+  "is_oa": true,
+  "link": "https://doi.org/10.1049/ell2.70612"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7220956329",
+  "doi": "10.1016/j.ress.2026.113604",
+  "title": "Feature Tokenizer Transformer-based Weibull proportional-hazards modeling for cable renewal planning: LLM-guided feature refinement in a Danish distribution network",
+  "year": 2026,
+  "date": "2026-10-08",
+  "type": "article",
+  "venue": "Reliability Engineering & System Safety",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Planning / design",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 9,
+  "kind": "journal",
+  "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S0951832026014067/pdf",
+  "oa_landing": "https://doi.org/10.1016/j.ress.2026.113604",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.ress.2026.113604"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7138877076",
+  "doi": "10.1609/aaai.v40i47.41441",
+  "title": "Physics-Informed Autonomous LLM Agents for Explainable Power Electronics Modulation Design",
+  "year": 2026,
+  "date": "2026-03-14",
+  "type": "conference-paper",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "venue_type": "conference",
+  "cites": 21,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Simulation / code generation",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 1,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 9,
+  "kind": "conference",
+  "oa_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/41441/45402",
+  "oa_landing": "https://doi.org/10.1609/aaai.v40i47.41441",
+  "is_oa": true,
+  "link": "https://doi.org/10.1609/aaai.v40i47.41441"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7211902866",
+  "doi": "10.1109/icws72778.2026.00018",
+  "title": "Large or Small? Cloud or Edge? Investigating the Use of Language Models for Smart Drone Services",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "IEEE International Conference on Web Services (ICWS)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 2,
+   "limits": 0
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/icws72778.2026.00018"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7123265136",
+  "doi": "10.1109/tii.2026.3708676",
+  "title": "LLM-DMD: Large Language Model-Based Power System Dynamic Model Discovery",
+  "year": 2026,
+  "date": "2026-01-01",
+  "type": "article",
+  "venue": "IEEE Transactions on Industrial Informatics",
+  "venue_type": "journal",
+  "cites": 4,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Simulation / code generation"
+  ],
+  "gen": [
+   "Conventional / thermal / nuclear"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 1,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "journal",
+  "oa_pdf": "https://arxiv.org/pdf/2601.05632",
+  "oa_landing": "http://arxiv.org/abs/2601.05632",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/tii.2026.3708676"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7117572809",
+  "doi": "10.1109/isgteurope64741.2025.11305583",
+  "title": "Power System Model Conversion using Large Language Models",
+  "year": 2025,
+  "date": "2025-10-20",
+  "type": "conference-paper",
+  "venue": "IEEE PES Innovative Smart Grid Technologies Europe",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Simulation / code generation",
+   "Planning / design"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 2,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 1,
+   "limits": 0
+  },
+  "qsum": 9,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/isgteurope64741.2025.11305583"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4416136565",
+  "doi": "10.1109/pesgm52009.2025.11225811",
+  "title": "Load Forecasting using Social Media Data and Distilled Large Language Model Text Embeddings",
+  "year": 2025,
+  "date": "2025-07-27",
+  "type": "conference-paper",
+  "venue": "IEEE Power Engineering Society General Meeting",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Simulation / code generation"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 1,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/pesgm52009.2025.11225811"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4416798185",
+  "doi": "10.1109/access.2025.3638429",
+  "title": "An In-Context LLM for PV-BESS Operations: Adaptive Day-Ahead Strategy Recommendation for Economic Optimization",
+  "year": 2025,
+  "date": "2025-01-01",
+  "type": "article",
+  "venue": "IEEE Access",
+  "venue_type": "journal",
+  "cites": 2,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Markets / customers",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 0,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1109/access.2025.3638429",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/access.2025.3638429"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214641425",
+  "doi": "10.1109/iisa71656.2026.11705601",
+  "title": "AI.grids: A Strategic Initiative Towards a Pan-European Foundation Model for Electricity Grids",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "International Conference on Information, Intelligence, Systems & Applications (IISA)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 1,
+   "limits": 0
+  },
+  "qsum": 6,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/iisa71656.2026.11705601"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4412871250",
+  "doi": "10.1109/tsg.2025.3589114",
+  "title": "Enhancing LLMs for Power System Simulations: A Feedback-Driven Multi-Agent Framework",
+  "year": 2025,
+  "date": "2025-07-18",
+  "type": "article",
+  "venue": "IEEE Transactions on Smart Grid",
+  "venue_type": "journal",
+  "cites": 96,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Simulation / code generation",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 0,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 10,
+  "kind": "journal",
+  "oa_pdf": "https://arxiv.org/pdf/2411.16707",
+  "oa_landing": "http://arxiv.org/abs/2411.16707",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/tsg.2025.3589114"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4413640872",
+  "doi": "10.1016/j.egyai.2025.100591",
+  "title": "Intelli-Dispatch-SQL: An LLM-based agent for reliable Text-to-SQL in power dispatching",
+  "year": 2025,
+  "date": "2025-08-26",
+  "type": "article",
+  "venue": "Energy and AI",
+  "venue_type": "journal",
+  "cites": 22,
+  "n_auth": 7,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1016/j.egyai.2025.100591",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.egyai.2025.100591"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7117557143",
+  "doi": "10.1109/ciycee67631.2025.11308865",
+  "title": "GPT-2-Augmented Sequence Modeling for Short-Term Load Forecasting",
+  "year": 2025,
+  "date": "2025-11-07",
+  "type": "conference-paper",
+  "venue": "IEEE China International Youth Conference on Electrical Engineering (CIYCEE)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 7,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "Planning / design"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 3,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/ciycee67631.2025.11308865"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7225997723",
+  "doi": "10.22541/essoar.15012143/v1",
+  "title": "Beyond Scarce Labels: Foundation Models for Mapping Oil, Gas, and Power Infrastructure",
+  "year": 2026,
+  "date": "2026-11-12",
+  "type": "preprint",
+  "venue": "ESS Open Archive",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 11,
+  "kind": "preprint",
+  "oa_pdf": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15012143/v1",
+  "oa_landing": "https://doi.org/10.22541/essoar.15012143/v1",
+  "is_oa": true,
+  "link": "https://doi.org/10.22541/essoar.15012143/v1"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7141652729",
+  "doi": "10.1109/iceaai68945.2026.11442575",
+  "title": "Research on Intelligent Agent and Automated Decision Support System for Distribution Network Planning Based on Large Language Models",
+  "year": 2026,
+  "date": "2026-01-16",
+  "type": "conference-paper",
+  "venue": "International Conference on Electrical Automation and Artificial Intelligence (ICEAAI)",
+  "venue_type": "conference",
+  "cites": 1,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Simulation / code generation",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 1,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/iceaai68945.2026.11442575"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7204535915",
+  "doi": "10.1016/j.watres.2026.126823",
+  "title": "Where should control sit? Reliability-cost trade-offs in delegating water distribution network optimisation to LLM agents",
+  "year": 2026,
+  "date": "2026-08-28",
+  "type": "article",
+  "venue": "Water Research",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 6,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1016/j.watres.2026.126823",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.watres.2026.126823"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7132844436",
+  "doi": "10.70470/estidamaa/2026/004",
+  "title": "Generative AI Data Centers and the Net-Zero Challenge: A Multi-Dimensional Assessment of Energy Demand and Carbon Emissions",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "article",
+  "venue": "ESTIDAMAA.",
+  "venue_type": "journal",
+  "cites": 1,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Other"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 2,
+   "limits": 1
+  },
+  "qsum": 8,
+  "kind": "journal",
+  "oa_pdf": "https://peninsula-press.ae/Journals/index.php/ESTIDAMAA/article/download/268/475",
+  "oa_landing": "https://doi.org/10.70470/estidamaa/2026/004",
+  "is_oa": true,
+  "link": "https://doi.org/10.70470/estidamaa/2026/004"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7238731947",
+  "doi": "10.1142/s0218001426400781",
+  "title": "A Knowledge-Augmented Large Language Model for Power System Security Risk Reasoning",
+  "year": 2026,
+  "date": "2026-11-23",
+  "type": "article",
+  "venue": "International Journal of Pattern Recognition and Artificial Intelligence",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Cybersecurity",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 11,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1142/s0218001426400781",
+  "is_oa": true,
+  "link": "https://doi.org/10.1142/s0218001426400781"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214034184",
+  "doi": "10.48550/arxiv.2609.23723",
+  "title": "Droop-Aware Foundation Model Power Flow",
+  "year": 2026,
+  "date": "2026-09-20",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Planning / design",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 7,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2609.23723",
+  "oa_landing": "https://arxiv.org/abs/2609.23723",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2609.23723"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7171914813",
+  "doi": "",
+  "title": "AGENTIC AI-ENABLED PHYSICS-INFORMED MACHINE LEARNING FRAMEWORK FOR INTELLIGENT BUILDING MODELING, CONTROL, AND AUTOMATION",
+  "year": 2026,
+  "date": "2026-06-26",
+  "type": "article",
+  "venue": "Syracuse University Libraries (Syracuse University)",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 1,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Planning / design"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 1,
+   "limits": 0
+  },
+  "qsum": 7,
+  "kind": "preprint",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://openalex.org/W7171914813"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7222290271",
+  "doi": "",
+  "title": "Foundation Models Versus Machine-Learning Algorithms: Results from a Load-Forecasting Challenge Under EU AI Act Requirements",
+  "year": 2026,
+  "date": "2026-09-25",
+  "type": "preprint",
+  "venue": "Cologne Open Science (RFH - University of Applied Sciences Cologne)",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model"
+  ],
+  "app": [
+   "Forecasting",
+   "Cybersecurity",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 6,
+  "kind": "preprint",
+  "oa_pdf": "https://cos.bibl.th-koeln.de/files/1513/bart26v-thk-ai.pdf",
+  "oa_landing": "https://cos.bibl.th-koeln.de/frontdoor/index/index/docId/1513",
+  "is_oa": true,
+  "link": "https://cos.bibl.th-koeln.de/frontdoor/index/index/docId/1513"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214044065",
+  "doi": "10.1109/icpsasia70813.2026.11691982",
+  "title": "Large Language Model Based Precision-Oriented Knowledge Question Answering Method for Power Secondary Operation",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "IEEE/IAS Industrial and Commercial Power System Asia (I&CPS Asia)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/icpsasia70813.2026.11691982"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7235492568",
+  "doi": "10.48550/arxiv.2611.19036",
+  "title": "B2G-Agent: An LLM-Based Multi-Agent Tool for End-to-End Building-Grid Interactions",
+  "year": 2026,
+  "date": "2026-11-14",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Markets / customers"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 2,
+   "limits": 2
+  },
+  "qsum": 11,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2611.19036",
+  "oa_landing": "https://arxiv.org/abs/2611.19036",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2611.19036"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7140024881",
+  "doi": "10.62643/ijerst.2026.v22.i1(s).2046",
+  "title": "Self-Learning AI Agents for Adaptive Decision-Making in Dynamic Environment",
+  "year": 2026,
+  "date": "2026-03-21",
+  "type": "article",
+  "venue": "International Journal of Engineering Research and Science & Technology",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 1,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic"
+  ],
+  "app": [
+   "Cybersecurity",
+   "Markets / customers"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 5,
+  "kind": "journal",
+  "oa_pdf": "https://ijerst.org/index.php/ijerst/article/download/2046/1855",
+  "oa_landing": "https://doi.org/10.62643/ijerst.2026.v22.i1(s).2046",
+  "is_oa": true,
+  "link": "https://doi.org/10.62643/ijerst.2026.v22.i1(s).2046"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4416132614",
+  "doi": "10.1145/3736425.3770103",
+  "title": "Bloom-LLM: Privacy-Preserving Large Language Model for Load Forecasting",
+  "year": 2025,
+  "date": "2025-11-11",
+  "type": "conference-paper",
+  "venue": "ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys)",
+  "venue_type": "conference",
+  "cites": 4,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Cybersecurity",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3736425.3770103",
+  "oa_landing": "https://doi.org/10.1145/3736425.3770103",
+  "is_oa": true,
+  "link": "https://doi.org/10.1145/3736425.3770103"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7124845959",
+  "doi": "10.1109/spet67577.2025.11335980",
+  "title": "Large Language Model-Based Speech Recognition Optimization Method for Power Dispatching Scenarios",
+  "year": 2025,
+  "date": "2025-09-19",
+  "type": "conference-paper",
+  "venue": "IEEE International Conference on Smart Power and Energy Technologies (SPET)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 6,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/spet67577.2025.11335980"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7131414274",
+  "doi": "10.48550/arxiv.2602.20683",
+  "title": "Grid-Mind: An LLM-Orchestrated Multi-Fidelity Agent for Automated Connection Impact Assessment",
+  "year": 2026,
+  "date": "2026-02-24",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 7,
+  "n_auth": 1,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 2,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 12,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2602.20683",
+  "oa_landing": "http://arxiv.org/abs/2602.20683",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2602.20683"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7220410784",
+  "doi": "10.24891/lacqqf",
+  "title": "The growth of generative artificial intelligence as a factor of investment transformation of the energy system based on the development of an integral index of energy intensity of data centers",
+  "year": 2026,
+  "date": "2026-09-30",
+  "type": "article",
+  "venue": "Economic Analysis Theory and Practice",
+  "venue_type": "journal",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Other"
+  ],
+  "app": [
+   "Planning / design"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 4,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.24891/lacqqf"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4414008660",
+  "doi": "10.1109/icipca65645.2025.11138180",
+  "title": "Large Language Model-Driven Innovations in Power Engineering Design and Their Influence on System Efficiency",
+  "year": 2025,
+  "date": "2025-06-28",
+  "type": "conference-paper",
+  "venue": "IEEE International Conference on Image Processing and Computer Applications (ICIPCA)",
+  "venue_type": "conference",
+  "cites": 1,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Planning / design",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 6,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/icipca65645.2025.11138180"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7201874382",
+  "doi": "10.1109/tia.2026.3721836",
+  "title": "A Novel Parallel Snake Optimizer with LLM-Enhanced Cross-Population Communication for KELM Hyperparameter Optimization and Applied in Power Load Forecasting",
+  "year": 2026,
+  "date": "2026-01-01",
+  "type": "article",
+  "venue": "IEEE Transactions on Industry Applications",
+  "venue_type": "journal",
+  "cites": 1,
+  "n_auth": 8,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "Planning / design"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 10,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/tia.2026.3721836"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7237053106",
+  "doi": "10.1109/icoco71370.2026.11792921",
+  "title": "SMARTWIND: An Agentic AI-Driven Renewable Energy Intelligence Framework for Wind Power Forecasting, Smart Grid Optimization, and Sustainable Energy Management",
+  "year": 2026,
+  "date": "2026-10-01",
+  "type": "conference-paper",
+  "venue": "IEEE International Conference on Computing (ICOCO)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/icoco71370.2026.11792921"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7129072678",
+  "doi": "10.1109/iceips67524.2025.11380906",
+  "title": "Renewable Energy Absorption Capacity Assessment Method of Power System Based on Fine-Tuning Large Language Model",
+  "year": 2025,
+  "date": "2025-10-31",
+  "type": "conference-paper",
+  "venue": "International Conference on Energy Internet and Power Systems (ICEIPS)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Planning / design"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 1,
+   "physical": 1,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/iceips67524.2025.11380906"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7223083461",
+  "doi": "10.1109/is71416.2026.11727357",
+  "title": "Intelligent Tuning of PID Controllers Based on AI Agents and LLM Models Applied to a Water Distribution System",
+  "year": 2026,
+  "date": "2026-09-01",
+  "type": "conference-paper",
+  "venue": "IEEE International Conference on Intelligent Systems",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/is71416.2026.11727357"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4410584267",
+  "doi": "10.1109/bigdatasecurity66063.2025.00024",
+  "title": "PGrid-Align: An Efficient Fine-tuning Method for Large-scale Language Models via Sparse Power Grid Operations Data",
+  "year": 2025,
+  "date": "2025-05-09",
+  "type": "conference-paper",
+  "venue": "IEEE Conference on Big Data Security on Cloud (BigDataSecurity)",
+  "venue_type": "conference",
+  "cites": 1,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 5,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/bigdatasecurity66063.2025.00024"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7223226461",
+  "doi": "10.21203/rs.3.rs-11447297/v1",
+  "title": "GRIDGUARD-AI: Scenario-Held-Out Cyberattack Detection with Explainable Assurance and Bounded Agentic Investigation",
+  "year": 2026,
+  "date": "2026-10-22",
+  "type": "preprint",
+  "venue": "Research Square",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic"
+  ],
+  "app": [
+   "Fault diagnosis / protection",
+   "Cybersecurity",
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "preprint",
+  "oa_pdf": "https://www.researchsquare.com/article/rs-11447297/latest.pdf",
+  "oa_landing": "https://doi.org/10.21203/rs.3.rs-11447297/v1",
+  "is_oa": true,
+  "link": "https://doi.org/10.21203/rs.3.rs-11447297/v1"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7213539519",
+  "doi": "10.1109/icpset70907.2026.11688547",
+  "title": "Short-Term Load Forecasting in New Power Systems via Fine-Tuned Large Language Models",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "International Conference on Power System and Energy Technology (ICPSET)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA",
+   "Markets / customers"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 8,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/icpset70907.2026.11688547"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7225150811",
+  "doi": "10.48550/arxiv.2611.02711",
+  "title": "Human-Supervised Artificial Intelligence Researchers in Electric Power Systems: Knowledge, Physics, Simulation, and Governance for Large Language Models",
+  "year": 2026,
+  "date": "2026-11-02",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Simulation / code generation",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 4,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2611.02711",
+  "oa_landing": "https://arxiv.org/abs/2611.02711",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2611.02711"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W3217599394",
+  "doi": "10.1109/jiot.2021.3131719",
+  "title": "Multiagent Bayesian Deep Reinforcement Learning for Microgrid Energy Management Under Communication Failures",
+  "year": 2021,
+  "date": "2021-12-01",
+  "type": "article",
+  "venue": "IEEE Internet of Things Journal",
+  "venue_type": "journal",
+  "cites": 77,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "EV / storage / microgrid"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "journal",
+  "oa_pdf": "https://arxiv.org/pdf/2111.11868",
+  "oa_landing": "http://arxiv.org/abs/2111.11868",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/jiot.2021.3131719"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4413457603",
+  "doi": "10.1109/cieec64805.2025.11116267",
+  "title": "Evaluation of Power System Operation Status Based on Large Language Model",
+  "year": 2025,
+  "date": "2025-05-16",
+  "type": "conference-paper",
+  "venue": "IEEE International Electrical and Energy Conference (CIEEC)",
+  "venue_type": "conference",
+  "cites": 2,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Knowledge / documents / QA",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/cieec64805.2025.11116267"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4416010793",
+  "doi": "10.1109/tsg.2025.3630562",
+  "title": "Generative AI-Enhanced Real-Time Anomaly Detection in Integrated Energy Systems",
+  "year": 2025,
+  "date": "2025-11-07",
+  "type": "article",
+  "venue": "IEEE Transactions on Smart Grid",
+  "venue_type": "journal",
+  "cites": 13,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model",
+   "Generative (GAN/VAE/diffusion)"
+  ],
+  "app": [
+   "Forecasting",
+   "Cybersecurity",
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/tsg.2025.3630562"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4414090085",
+  "doi": "10.1016/j.inffus.2025.103692",
+  "title": "Spatio-temporal data fusion framework based on large language model for enhanced prediction of electric vehicle charging demand in smart grid management",
+  "year": 2025,
+  "date": "2025-09-10",
+  "type": "article",
+  "venue": "Information Fusion",
+  "venue_type": "journal",
+  "cites": 42,
+  "n_auth": 11,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 1,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 6,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1016/j.inffus.2025.103692",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.inffus.2025.103692"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4410086629",
+  "doi": "10.1109/tits.2025.3564389",
+  "title": "EV Charging System Considering Power Dispatching Based on Multi-Agent LLMs and CGAN",
+  "year": 2025,
+  "date": "2025-05-05",
+  "type": "article",
+  "venue": "IEEE Transactions on Intelligent Transportation Systems",
+  "venue_type": "journal",
+  "cites": 24,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "Generative (GAN/VAE/diffusion)",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Markets / customers",
+   "EV / storage / microgrid"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 4,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/tits.2025.3564389"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7117240474",
+  "doi": "10.22541/essoar.176662283.32165404/v1",
+  "title": "Precipitation Downscaling with Diffusion Models Conditioned on the Prithvi Weather Foundation Model",
+  "year": 2025,
+  "date": "2025-12-25",
+  "type": "preprint",
+  "venue": "ESS Open Archive",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 9,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Foundation / time-series model",
+   "Generative (GAN/VAE/diffusion)"
+  ],
+  "app": [
+   "Simulation / code generation",
+   "Planning / design"
+  ],
+  "gen": [
+   "Renewable",
+   "Conventional / thermal / nuclear"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 9,
+  "kind": "preprint",
+  "oa_pdf": "https://essopenarchive.org/doi/pdf/10.22541/essoar.176662283.32165404/v1",
+  "oa_landing": "https://doi.org/10.22541/essoar.176662283.32165404/v1",
+  "is_oa": true,
+  "link": "https://doi.org/10.22541/essoar.176662283.32165404/v1"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7133344109",
+  "doi": "10.1109/psgai68158.2025.11412966",
+  "title": "Risk Assessment in Power Engineering Designs: Utilizing LLMs for Failure Mode Analysis",
+  "year": 2025,
+  "date": "2025-12-26",
+  "type": "conference-paper",
+  "venue": "International Conference on Power Systems, Smart Grid, and Artificial Intelligence (PSGAI)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Planning / design",
+   "Maintenance / asset monitoring",
+   "Knowledge / documents / QA",
+   "EV / storage / microgrid"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 6,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/psgai68158.2025.11412966"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7140195469",
+  "doi": "10.1016/j.egyai.2026.100733",
+  "title": "An enhanced explainable large language model-based framework for electric vehicle charging station occupancy prediction",
+  "year": 2026,
+  "date": "2026-03-24",
+  "type": "article",
+  "venue": "Energy and AI",
+  "venue_type": "journal",
+  "cites": 7,
+  "n_auth": 2,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Markets / customers",
+   "EV / storage / microgrid"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 8,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1016/j.egyai.2026.100733",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.egyai.2026.100733"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7167504354",
+  "doi": "10.1109/tsg.2026.3710392",
+  "title": "Two-Stage Active Distribution Network Voltage Control via LLM-RL Collaboration: A Hybrid Knowledge-Data-Driven Approach",
+  "year": 2026,
+  "date": "2026-07-06",
+  "type": "article",
+  "venue": "IEEE Transactions on Smart Grid",
+  "venue_type": "journal",
+  "cites": 4,
+  "n_auth": 7,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 1,
+   "physical": 0,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 6,
+  "kind": "journal",
+  "oa_pdf": "https://arxiv.org/pdf/2602.21715",
+  "oa_landing": "http://arxiv.org/abs/2602.21715",
+  "is_oa": true,
+  "link": "https://doi.org/10.1109/tsg.2026.3710392"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7214231744",
+  "doi": "10.1109/pesgm58988.2026.11693199",
+  "title": "Large Language Model as An Operator: An Experience-Driven Solution for Day-Ahead Volt/Var Schedule in Distribution Networks",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "IEEE Power Engineering Society General Meeting",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 8,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "EV / storage / microgrid"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 4,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/pesgm58988.2026.11693199"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4394898093",
+  "doi": "10.1145/3650400.3650526",
+  "title": "Knowledge Graph-Based Credibility Evaluation Method for Electric Grid Large Language Model Knowledge Question-Answering",
+  "year": 2023,
+  "date": "2023-10-20",
+  "type": "conference-paper",
+  "venue": "International Conference on Electronic Information Technology and Computer Engineering (EITCE)",
+  "venue_type": "conference",
+  "cites": 4,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 8,
+  "kind": "conference",
+  "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3650400.3650526",
+  "oa_landing": "https://doi.org/10.1145/3650400.3650526",
+  "is_oa": true,
+  "link": "https://doi.org/10.1145/3650400.3650526"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7160427015",
+  "doi": "10.1016/j.egyai.2026.100760",
+  "title": "A generative AI-Enhanced hybrid framework for reliable long-term photovoltaic power forecasting",
+  "year": 2026,
+  "date": "2026-05-01",
+  "type": "article",
+  "venue": "Energy and AI",
+  "venue_type": "journal",
+  "cites": 1,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Generative (GAN/VAE/diffusion)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Maintenance / asset monitoring",
+   "Markets / customers",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 0,
+   "limits": 1
+  },
+  "qsum": 9,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1016/j.egyai.2026.100760",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.egyai.2026.100760"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7138880224",
+  "doi": "10.1016/j.segan.2026.102207",
+  "title": "A review of multimodal large language models for smart grids management and control",
+  "year": 2026,
+  "date": "2026-03-19",
+  "type": "review",
+  "venue": "Sustainable Energy Grids and Networks",
+  "venue_type": "journal",
+  "cites": 2,
+  "n_auth": 7,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Planning / design",
+   "Markets / customers"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 4,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1016/j.segan.2026.102207",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.segan.2026.102207"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4411549318",
+  "doi": "10.31979/etd.ed74-jfrt",
+  "title": "Transformer Integration, Fine-tuning and Zero-Shot Learning for State of Health Estimation in Li-ion Batteries using Large Language Models",
+  "year": 2025,
+  "date": "2025-01-01",
+  "type": "dissertation",
+  "venue": "San José State University ScholarWorks (San Jose State University)",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 1,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Maintenance / asset monitoring",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "preprint",
+  "oa_pdf": "https://scholarworks.sjsu.edu/context/etd_projects/article/2524/viewcontent/Chinmay_Nilesh_Mahagaonkar_CS298_report_final.pdf",
+  "oa_landing": "https://scholarworks.sjsu.edu/etd_projects/1524",
+  "is_oa": true,
+  "link": "https://doi.org/10.31979/etd.ed74-jfrt"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7166731080",
+  "doi": "10.48550/arxiv.2606.28570",
+  "title": "Digitizing Coaching Intelligence: An Agentic Framework for Holistic Athlete Profiling using VLM and RAG",
+  "year": 2026,
+  "date": "2026-06-26",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "Retrieval-augmented",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 1,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 9,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2606.28570",
+  "oa_landing": "https://arxiv.org/abs/2606.28570",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2606.28570"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7204084549",
+  "doi": "10.1109/jcc72984.2026.00062",
+  "title": "Chameleon: A Deception Defense Strategy Against LLM-Assisted Attacker in New Power Systems",
+  "year": 2026,
+  "date": "2026-07-01",
+  "type": "conference-paper",
+  "venue": "IEEE International Conference on Joint Cloud Computing (JCC)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Cybersecurity",
+   "Operation / dispatch / OPF",
+   "Planning / design"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/jcc72984.2026.00062"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7127352428",
+  "doi": "10.1109/tsg.2026.3660950",
+  "title": "CarbonGPT: Meta Causal Graph-Enhanced Large Language Models for Carbon Emission Forecasting in Large-Scale Power Distribution Networks",
+  "year": 2026,
+  "date": "2026-02-03",
+  "type": "article",
+  "venue": "IEEE Transactions on Smart Grid",
+  "venue_type": "journal",
+  "cites": 13,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "EV / storage / microgrid"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 1,
+   "baseline": 0,
+   "physical": 1,
+   "repro": 2,
+   "limits": 1
+  },
+  "qsum": 8,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/tsg.2026.3660950"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7143428653",
+  "doi": "10.48550/arxiv.2603.26005",
+  "title": "AutoB2G: Agentic Simulation and Reinforcement Learning for Spatio-Temporal Grid-Interactive Building Control",
+  "year": 2026,
+  "date": "2026-03-27",
+  "type": "preprint",
+  "venue": "arXiv",
+  "venue_type": "repository",
+  "cites": 4,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Agent / agentic",
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 0,
+   "baseline": 0,
+   "physical": 2,
+   "repro": 0,
+   "limits": 0
+  },
+  "qsum": 5,
+  "kind": "preprint",
+  "oa_pdf": "https://arxiv.org/pdf/2603.26005",
+  "oa_landing": "https://arxiv.org/abs/2603.26005",
+  "is_oa": true,
+  "link": "https://doi.org/10.48550/arxiv.2603.26005"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7165635399",
+  "doi": "10.5281/zenodo.20808187",
+  "title": "Smart Grids with Renewable Energy Uncertainty Management for Hybrid Generative AI–Enhanced Load Forecasting Model",
+  "year": 2026,
+  "date": "2026-06-23",
+  "type": "article",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "venue_type": "repository",
+  "cites": 0,
+  "n_auth": 4,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Generative (GAN/VAE/diffusion)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 1,
+   "data": 2,
+   "baseline": 0,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 7,
+  "kind": "preprint",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.5281/zenodo.20808187",
+  "is_oa": true,
+  "link": "https://doi.org/10.5281/zenodo.20808187"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7223044851",
+  "doi": "10.1109/uralcon71028.2026.11734763",
+  "title": "WeatherReason: Evaluating LLM Reasoning on Meteorological Tables for Power System Decision Support",
+  "year": 2026,
+  "date": "2026-09-01",
+  "type": "conference-paper",
+  "venue": "International Ural Conference on Electrical Power Engineering (UralCon)",
+  "venue_type": "conference",
+  "cites": 0,
+  "n_auth": 3,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Operation / dispatch / OPF",
+   "Simulation / code generation",
+   "Knowledge / documents / QA"
+  ],
+  "gen": [],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 2,
+   "data": 2,
+   "baseline": 1,
+   "physical": 2,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 12,
+  "kind": "conference",
+  "oa_pdf": "",
+  "oa_landing": "",
+  "is_oa": false,
+  "link": "https://doi.org/10.1109/uralcon71028.2026.11734763"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W7172029081",
+  "doi": "10.1016/j.enconman.2026.121974",
+  "title": "Physics-informed LLM-guided dynamic spatio-temporal graph deep network for short-term wind farm power forecasting",
+  "year": 2026,
+  "date": "2026-07-31",
+  "type": "article",
+  "venue": "Energy Conversion and Management",
+  "venue_type": "journal",
+  "cites": 5,
+  "n_auth": 5,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "LLM (prompting / fine-tuning)"
+  ],
+  "app": [
+   "Forecasting",
+   "Operation / dispatch / OPF",
+   "Maintenance / asset monitoring"
+  ],
+  "gen": [
+   "Renewable"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 0,
+   "method": 1,
+   "data": 2,
+   "baseline": 2,
+   "physical": 2,
+   "repro": 1,
+   "limits": 2
+  },
+  "qsum": 10,
+  "kind": "journal",
+  "oa_pdf": "https://www.sciencedirect.com/science/article/pii/S019689042600943X/pdf",
+  "oa_landing": "https://doi.org/10.1016/j.enconman.2026.121974",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.enconman.2026.121974"
+ },
+ {
+  "src": "openalex",
+  "id": "https://openalex.org/W4408541652",
+  "doi": "10.1016/j.egyai.2025.100501",
+  "title": "Data efficiency assessment of generative adversarial networks in energy applications",
+  "year": 2025,
+  "date": "2025-03-18",
+  "type": "article",
+  "venue": "Energy and AI",
+  "venue_type": "journal",
+  "cites": 40,
+  "n_auth": 6,
+  "lang": "en",
+  "retracted": false,
+  "tech": [
+   "Generative (GAN/VAE/diffusion)"
+  ],
+  "app": [
+   "Forecasting"
+  ],
+  "gen": [
+   "Renewable",
+   "Conventional / thermal / nuclear"
+  ],
+  "empirical": true,
+  "q": {
+   "problem": 2,
+   "method": 0,
+   "data": 2,
+   "baseline": 2,
+   "physical": 0,
+   "repro": 0,
+   "limits": 2
+  },
+  "qsum": 8,
+  "kind": "journal",
+  "oa_pdf": "",
+  "oa_landing": "https://doi.org/10.1016/j.egyai.2025.100501",
+  "is_oa": true,
+  "link": "https://doi.org/10.1016/j.egyai.2025.100501"
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "identified": 3347,
+ "duplicates_removed": 61,
+ "removed_before_screening": {
+  "retracted/non-article type/non-English/no abstract": 636
+ },
+ "screened": 2650,
+ "excluded_screening": {
+  "not an electric power system application": 620,
+  "off-scope use of \"power\"/AI energy use": 118,
+  "generative/LLM/agent technology not central": 99
+ },
+ "included": 1813,
+ "empirical": 1369
+}

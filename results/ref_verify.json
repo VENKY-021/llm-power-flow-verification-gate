@@ -1,0 +1,870 @@
+{
+ "prisma2020": {
+  "doi": "10.1136/bmj.n71",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+  "venue": "BMJ",
+  "year": 2021,
+  "first_author": "Page"
+ },
+ "prismascr": {
+  "doi": "10.7326/M18-0850",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+  "venue": "Annals of Internal Medicine",
+  "year": 2018,
+  "first_author": "Tricco"
+ },
+ "pandapower": {
+  "doi": "10.1109/TPWRS.2018.2829021",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Pandapower—An Open-Source Python Tool for Convenient Modeling, Analysis, and Optimization of Electric Power Systems",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2018,
+  "first_author": "Thurner"
+ },
+ "matpower": {
+  "doi": "10.1109/TPWRS.2010.2051168",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "MATPOWER: Steady-State Operations, Planning, and Analysis Tools for Power Systems Research and Education",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2011,
+  "first_author": "Zimmerman"
+ },
+ "vaswani2017": {
+  "doi": "10.48550/arXiv.1706.03762",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Attention Is All You Need",
+  "venue": "arXiv",
+  "year": 2017,
+  "first_author": "Vaswani"
+ },
+ "brown2020": {
+  "doi": "10.48550/arXiv.2005.14165",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Language Models are Few-Shot Learners",
+  "venue": "arXiv",
+  "year": 2020,
+  "first_author": "Brown"
+ },
+ "react": {
+  "doi": "10.48550/arXiv.2210.03629",
+  "status": "verified",
+  "type": "preprint",
+  "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "venue": "arXiv",
+  "year": 2022,
+  "first_author": "Yao"
+ },
+ "toolformer": {
+  "doi": "10.48550/arXiv.2302.04761",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+  "venue": "arXiv",
+  "year": 2023,
+  "first_author": "Schick"
+ },
+ "lewis2020rag": {
+  "doi": "10.48550/arXiv.2005.11401",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "venue": "arXiv",
+  "year": 2020,
+  "first_author": "Lewis"
+ },
+ "ji2023halluc": {
+  "doi": "10.1145/3571730",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Survey of Hallucination in Natural Language Generation",
+  "venue": "ACM Computing Surveys",
+  "year": 2023,
+  "first_author": "Ji"
+ },
+ "qwen25": {
+  "doi": "10.48550/arXiv.2412.15115",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Qwen2.5 Technical Report",
+  "venue": "arXiv",
+  "year": 2024,
+  "first_author": "Qwen"
+ },
+ "llama3": {
+  "doi": "10.48550/arXiv.2407.21783",
+  "status": "verified",
+  "type": "preprint",
+  "title": "The Llama 3 Herd of Models",
+  "venue": "arXiv",
+  "year": 2024,
+  "first_author": "Grattafiori"
+ },
+ "raissi2019": {
+  "doi": "10.1016/j.jcp.2018.10.045",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+  "venue": "Journal of Computational Physics",
+  "year": 2019,
+  "first_author": "Raissi"
+ },
+ "misyris2020": {
+  "doi": "10.1109/PESGM41954.2020.9282004",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "Physics-Informed Neural Networks for Power Systems",
+  "venue": "2020 IEEE Power \\& Energy Society General Meeting (PESGM)",
+  "year": 2020,
+  "first_author": "Misyris"
+ },
+ "lecun2015": {
+  "doi": "10.1038/nature14539",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Deep learning",
+  "venue": "Nature",
+  "year": 2015,
+  "first_author": "LeCun"
+ },
+ "abur2004": {
+  "doi": "10.1201/9780203913673",
+  "status": "verified",
+  "type": "book",
+  "title": "Power System State Estimation",
+  "venue": "",
+  "year": 2004,
+  "first_author": "Abur"
+ },
+ "hatziargyriou2021": {
+  "doi": "10.1109/TPWRS.2020.3041774",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Definition and Classification of Power System Stability – Revisited &amp; Extended",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2021,
+  "first_author": "Hatziargyriou"
+ },
+ "milano2018": {
+  "doi": "10.23919/PSCC.2018.8450880",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "Foundations and Challenges of Low-Inertia Systems (Invited Paper)",
+  "venue": "2018 Power Systems Computation Conference (PSCC)",
+  "year": 2018,
+  "first_author": "Milano"
+ },
+ "wang2019forecast": {
+  "doi": "10.1016/j.enconman.2019.111799",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "A review of deep learning for renewable energy forecasting",
+  "venue": "Energy Conversion and Management",
+  "year": 2019,
+  "first_author": "Wang"
+ },
+ "marot2020l2rpn": {
+  "doi": "10.1016/j.epsr.2020.106635",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Learning to run a power network challenge for training topology controllers",
+  "venue": "Electric Power Systems Research",
+  "year": 2020,
+  "first_author": "Marot"
+ },
+ "glavic2017": {
+  "doi": "10.1016/j.ifacol.2017.08.1217",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Reinforcement Learning for Electric Power System Decision and Control: Past Considerations and Perspectives",
+  "venue": "IFAC-PapersOnLine",
+  "year": 2017,
+  "first_author": "Glavic"
+ },
+ "chen2022rl": {
+  "doi": "10.1109/TSG.2022.3154718",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Reinforcement Learning for Selective Key Applications in Power Systems: Recent Advances and Future Challenges",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2022,
+  "first_author": "Chen"
+ },
+ "duan2019avc": {
+  "doi": "10.1109/pesgm40551.2019.8973924",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "Autonomous Voltage Control for Grid Operation Using Deep Reinforcement Learning",
+  "venue": "2019 IEEE Power \\& Energy Society General Meeting (PESGM)",
+  "year": 2019,
+  "first_author": "Diao"
+ },
+ "severson2019": {
+  "doi": "10.1038/s41560-019-0356-8",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Data-driven prediction of battery cycle life before capacity degradation",
+  "venue": "Nature Energy",
+  "year": 2019,
+  "first_author": "Severson"
+ },
+ "stetco2019": {
+  "doi": "10.1016/j.renene.2018.10.047",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Machine learning methods for wind turbine condition monitoring: A review",
+  "venue": "Renewable Energy",
+  "year": 2019,
+  "first_author": "Stetco"
+ },
+ "yang2018solar": {
+  "doi": "10.1016/j.solener.2017.11.023",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "History and trends in solar irradiance and PV power forecasting: A preliminary assessment and review using text mining",
+  "venue": "Solar Energy",
+  "year": 2018,
+  "first_author": "Yang"
+ },
+ "smartfault2025": {
+  "doi": "10.1109/access.2025.3596791",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Smart Fault Detection, Classification, and Localization in Distribution Networks: AI-Driven Approaches and Emerging Technologies",
+  "venue": "IEEE Access",
+  "year": 2025,
+  "first_author": "Wang"
+ },
+ "aidemand2024": {
+  "doi": "10.1109/access.2024.3440217",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Will Energy-Hungry AI Create a Baseload Power Demand Boom?",
+  "venue": "IEEE Access",
+  "year": 2024,
+  "first_author": "Kristiansen Nøland"
+ },
+ "liu2011fdi": {
+  "doi": "10.1145/1952982.1952995",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "False data injection attacks against state estimation in electric power grids",
+  "venue": "ACM Transactions on Information and System Security",
+  "year": 2011,
+  "first_author": "Liu"
+ },
+ "liang2017ukraine": {
+  "doi": "10.1109/TPWRS.2016.2631891",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "The 2015 Ukraine Blackout: Implications for False Data Injection Attacks",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2017,
+  "first_author": "Liang"
+ },
+ "langner2011": {
+  "doi": "10.1109/MSP.2011.67",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Stuxnet: Dissecting a Cyberwarfare Weapon",
+  "venue": "IEEE Security \\& Privacy Magazine",
+  "year": 2011,
+  "first_author": "Langner"
+ },
+ "kosut2011": {
+  "doi": "10.1109/TSG.2011.2163807",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Malicious Data Attacks on the Smart Grid",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2011,
+  "first_author": "Kosut"
+ },
+ "ozay2016": {
+  "doi": "10.1109/TNNLS.2015.2404803",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Machine Learning Methods for Attack Detection in the Smart Grid",
+  "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+  "year": 2016,
+  "first_author": "Ozay"
+ },
+ "he2017fdi": {
+  "doi": "10.1109/TSG.2017.2703842",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Real-Time Detection of False Data Injection Attacks in Smart Grid: A Deep Learning-Based Intelligent Mechanism",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2017,
+  "first_author": "He"
+ },
+ "pan2015ids": {
+  "doi": "10.1109/TSG.2015.2409775",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Developing a Hybrid Intrusion Detection System Using Data Mining for Power Systems",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2015,
+  "first_author": "Pan"
+ },
+ "mlvuln2024": {
+  "doi": "10.1109/jiot.2024.3349381",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Vulnerability of Machine Learning Approaches Applied in IoT-Based Smart Grid: A Review",
+  "venue": "IEEE Internet of Things Journal",
+  "year": 2024,
+  "first_author": "Zhang"
+ },
+ "advml2025": {
+  "doi": "10.1007/s10462-025-11147-4",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Adversarial machine learning: a review of methods, tools, and critical industry sectors",
+  "venue": "Artificial Intelligence Review",
+  "year": 2025,
+  "first_author": "Pelekis"
+ },
+ "nistairmf": {
+  "doi": "10.6028/NIST.AI.100-1",
+  "status": "verified",
+  "type": "report",
+  "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+  "venue": "",
+  "year": 2023,
+  "first_author": "Tabassi"
+ },
+ "nist80082": {
+  "doi": "10.6028/NIST.SP.800-82r3",
+  "status": "verified",
+  "type": "report",
+  "title": "Guide to Operational Technology (OT) security",
+  "venue": "",
+  "year": 2023,
+  "first_author": "Stouffer"
+ },
+ "nistcsf2": {
+  "doi": "10.6028/NIST.CSWP.29",
+  "status": "verified",
+  "type": "report",
+  "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+  "venue": "",
+  "year": 2024,
+  "first_author": null
+ },
+ "llmdispatch2025": {
+  "doi": "10.1038/s41598-025-91940-x",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "A large language model for advanced power dispatch",
+  "venue": "Scientific Reports",
+  "year": 2025,
+  "first_author": "Cheng"
+ },
+ "srtransformers2025": {
+  "doi": "10.1016/j.apenergy.2025.126670",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "A systematic review of transformers and large language models in the energy sector: towards agentic digital twins",
+  "venue": "Applied Energy",
+  "year": 2025,
+  "first_author": "Antonesi"
+ },
+ "gptopf2023": {
+  "doi": "10.1109/tpwrs.2023.3338961",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Real-Time Optimal Power Flow With Linguistic Stipulations: Integrating GPT-Agent and Deep Reinforcement Learning",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2024,
+  "first_author": "Yan"
+ },
+ "llmthreats2024": {
+  "doi": "10.1109/tsg.2024.3373256",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Applying Large Language Models to Power Systems: Potential Security Threats",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2024,
+  "first_author": "Ruan"
+ },
+ "lfm2024": {
+  "doi": "10.1109/pesgm51994.2024.10688670",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "Large Foundation Models for Power Systems",
+  "venue": "2024 IEEE Power \\& Energy Society General Meeting (PESGM)",
+  "year": 2024,
+  "first_author": "Huang"
+ },
+ "llmenergyrev2025": {
+  "doi": "10.1109/access.2025.3610994",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "A Review of Large Language Models for Energy Systems: Applications, Challenges, and Future Prospects",
+  "venue": "IEEE Access",
+  "year": 2025,
+  "first_author": "Mirshekali"
+ },
+ "feedbackma2025": {
+  "doi": "10.1109/tsg.2025.3589114",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Enhancing LLMs for Power System Simulations: A Feedback-Driven Multi-Agent Framework",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2025,
+  "first_author": "Jia"
+ },
+ "chatgptcyber2024": {
+  "doi": "10.1109/pesgm51994.2024.10688863",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "ChatGPT and Other Large Language Models for Cybersecurity of Smart Grid Applications",
+  "venue": "2024 IEEE Power \\& Energy Society General Meeting (PESGM)",
+  "year": 2024,
+  "first_author": "Zaboli"
+ },
+ "madani2025": {
+  "doi": "10.1016/j.egyr.2025.06.051",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Large Language Models Integration in Smart Grids",
+  "venue": "Energy Reports",
+  "year": 2025,
+  "first_author": "Madani"
+ },
+ "chatgptopendss2023": {
+  "doi": "10.1109/tpwrs.2023.3315543",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "On the Potential of ChatGPT to Generate Distribution Systems for Load Flow Studies Using OpenDSS",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2023,
+  "first_author": "Bonadia"
+ },
+ "agenticsg2026": {
+  "doi": "10.3390/en19030617",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Agentic Artificial Intelligence for Smart Grids: A Comprehensive Review of Autonomous, Safe, and Explainable Control Frameworks",
+  "venue": "Energies",
+  "year": 2026,
+  "first_author": "Kiasari"
+ },
+ "llmload2025": {
+  "doi": "10.1109/tpwrs.2025.3548891",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Empower Pre-Trained Large Language Models for Building-Level Load Forecasting",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2025,
+  "first_author": "Zhou"
+ },
+ "powergraphllm2025": {
+  "doi": "10.1109/tpwrs.2025.3596774",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "PowerGraph-LLM: Novel Power Grid Graph Embedding and Optimization With Large Language Models",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2025,
+  "first_author": "Bernier"
+ },
+ "llmcybersurvey2025": {
+  "doi": "10.3389/fenrg.2025.1531655",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Exploring the emerging role of large language models in smart grid cybersecurity: a survey of attacks, detection mechanisms, and mitigation strategies",
+  "venue": "Frontiers in Energy Research",
+  "year": 2025,
+  "first_author": "Ibrahim"
+ },
+ "gridmind2025": {
+  "doi": "10.1145/3731599.3767409",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "GridMind: LLMs-Powered Agents for Power System Analysis and Operations",
+  "venue": "Proceedings of the SC '25 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+  "year": 2025,
+  "first_author": "Jin"
+ },
+ "powerpm2024": {
+  "doi": "10.52202/079017-3659",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "PowerPM: Foundation Model for Power Systems",
+  "venue": "Advances in Neural Information Processing Systems 37",
+  "year": 2024,
+  "first_author": "Tu"
+ },
+ "poweragent2025": {
+  "doi": "10.1109/mpe.2025.3579718",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "PowerAgent: A Road Map Toward Agentic Intelligence in Power Systems: Foundation Model, Model Context Protocol, and Workflow",
+  "venue": "IEEE Power and Energy Magazine",
+  "year": 2025,
+  "first_author": "Zhang"
+ },
+ "llmadn2025": {
+  "doi": "10.1109/tsg.2025.3621438",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Large Language Model Powered Automated Modeling and Optimization of Active Distribution Network Dispatch Problems",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2026,
+  "first_author": "Yang"
+ },
+ "amjad2025": {
+  "doi": "10.1109/access.2025.3599922",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Review of LLMs Applications in Electrical Power and Energy Systems",
+  "venue": "IEEE Access",
+  "year": 2025,
+  "first_author": "Amjad"
+ },
+ "llmtrip2024": {
+  "doi": "10.1109/tsg.2024.3453649",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "A Large Language Model for Determining Partial Tripping of Distributed Energy Resources",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2025,
+  "first_author": "Zhao"
+ },
+ "toolgrid2025": {
+  "doi": "10.1109/tpwrs.2025.3609049",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Power Grid Model Generation Based on the Tool-Augmented Large Language Model",
+  "venue": "IEEE Transactions on Power Systems",
+  "year": 2025,
+  "first_author": "Deng"
+ },
+ "repower2025": {
+  "doi": "10.1016/j.patter.2025.101211",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "RePower: An LLM-driven autonomous platform for power system data-guided research",
+  "venue": "Patterns",
+  "year": 2025,
+  "first_author": "Liu"
+ },
+ "lemad2025": {
+  "doi": "10.3390/electronics14153008",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "LEMAD: LLM-Empowered Multi-Agent System for Anomaly Detection in Power Grid Services",
+  "venue": "Electronics",
+  "year": 2025,
+  "first_author": "Ji"
+ },
+ "unseentools2026": {
+  "doi": "10.1109/pesim67009.2026.11438280",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "Enabling Large Language Models to Perform Power System Simulations with Previously Unseen Tools: A Case of Daline",
+  "venue": "2026 IEEE PES International Meeting (PES IM)",
+  "year": 2026,
+  "first_author": "Jia"
+ },
+ "llmpsrev2025": {
+  "doi": "10.1109/access.2025.3637226",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "A Comprehensive Review on the Application of Large Language Models (LLMs) in Power Systems",
+  "venue": "IEEE Access",
+  "year": 2025,
+  "first_author": "Ghafari"
+ },
+ "agenticrser2025": {
+  "doi": "10.1016/j.rser.2025.116218",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Beyond automation: Unveiling the potential of agentic intelligence",
+  "venue": "Renewable and Sustainable Energy Reviews",
+  "year": 2026,
+  "first_author": "Tirulo"
+ },
+ "llmdsse2024": {
+  "doi": "10.1109/jiot.2024.3483441",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Large Language Model-Aided Edge Learning in Distribution System State Estimation",
+  "venue": "IEEE Internet of Things Journal",
+  "year": 2025,
+  "first_author": "Xie"
+ },
+ "zerotrust2024": {
+  "doi": "10.1109/icc51166.2024.10622574",
+  "status": "verified",
+  "type": "proceedings-article",
+  "title": "A Zero Trust Framework for Realization and Defense Against Generative AI Attacks in Power Grid",
+  "venue": "ICC 2024 - IEEE International Conference on Communications",
+  "year": 2024,
+  "first_author": "Munir"
+ },
+ "rl2llm2025": {
+  "doi": "10.1109/tsg.2025.3568226",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "RL2: Reinforce Large Language Model to Assist Safe Reinforcement Learning for Energy Management of Active Distribution Networks",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2025,
+  "first_author": "Yang"
+ },
+ "skygpt2024": {
+  "doi": "10.1016/j.adapen.2024.100172",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "SkyGPT: Probabilistic ultra-short-term solar forecasting using synthetic sky images from physics-constrained VideoGPT",
+  "venue": "Advances in Applied Energy",
+  "year": 2024,
+  "first_author": "Nie"
+ },
+ "genaisolar2025": {
+  "doi": "10.1016/j.apenergy.2025.125296",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Revolutionizing solar energy resources: The central role of generative AI in elevating system sustainability and efficiency",
+  "venue": "Applied Energy",
+  "year": 2025,
+  "first_author": "Mousavi"
+ },
+ "energydiff2025": {
+  "doi": "10.1109/tsg.2025.3581472",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "EnergyDiff: Universal Time-Series Energy Data Generation Using Diffusion Models",
+  "venue": "IEEE Transactions on Smart Grid",
+  "year": 2025,
+  "first_author": "Lin"
+ },
+ "tsfm2025": {
+  "doi": "10.1109/access.2025.3648056",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Benchmarking Time Series Foundation Models for Short-Term Household Electricity Load Forecasting",
+  "venue": "IEEE Access",
+  "year": 2025,
+  "first_author": "Meyer"
+ },
+ "cali2026": {
+  "doi": "10.1007/s10462-026-11545-2",
+  "status": "verified",
+  "type": "journal-article",
+  "title": "Generative AI and LLM applications in renewable energy and smart grids: a systematic review for the sustainable energy transition",
+  "venue": "Artificial Intelligence Review",
+  "year": 2026,
+  "first_author": "Cali"
+ },
+ "psab2026": {
+  "doi": "10.48550/arXiv.2606.20950",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Power Systems Agent Benchmark: Executable Evaluation of AI Agents in Electric Power Engineering",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Trashchenkov"
+ },
+ "pabss2026": {
+  "doi": "10.48550/arXiv.2606.18789",
+  "status": "verified",
+  "type": "preprint",
+  "title": "PowerAgentBench-SS: A Benchmark for Agentic AI in Power System Steady-State Studies",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Mylonas"
+ },
+ "restorebench2026": {
+  "doi": "10.48550/arXiv.2609.00384",
+  "status": "verified",
+  "type": "preprint",
+  "title": "RestoreBench: Can AI Agents Restore Power Flow Convergence?",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Mansutti"
+ },
+ "tutorial2026": {
+  "doi": "10.48550/arXiv.2607.18147",
+  "status": "verified",
+  "type": "preprint",
+  "title": "LLMs and Agentic AI Systems for Smart Grids: A Tutorial on Architectures and Applications",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Rojas"
+ },
+ "gridanchor2026": {
+  "doi": "10.48550/arXiv.2611.25158",
+  "status": "verified",
+  "type": "preprint",
+  "title": "GridAnchor: Specialized Multi-Agent AI for Safeguarding Autonomous Energy Systems Against Cyber-Physical Hallucinations",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Bahi"
+ },
+ "ghosh2025": {
+  "doi": "10.48550/arXiv.2511.14478",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Agentic AI Systems in Electrical Power Systems Engineering: Current State-of-the-Art and Challenges",
+  "venue": "arXiv",
+  "year": 2025,
+  "first_author": "Ghosh"
+ },
+ "capgap2026": {
+  "doi": "10.48550/arXiv.2607.28822",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Agentic Artificial Intelligence for Power Systems: Strategies to Identify and Close Capability Gaps",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Tsybina"
+ },
+ "sarwar2025": {
+  "doi": "10.48550/arXiv.2512.13004",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Large Language Models for Power System Applications: A Comprehensive Literature Survey",
+  "venue": "arXiv",
+  "year": 2025,
+  "first_author": "Sarwar"
+ },
+ "relayllm2026": {
+  "doi": "10.48550/arXiv.2601.04443",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Large Language Models for Detecting Cyberattacks on Smart Grid Protective Relays",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Saber"
+ },
+ "agcllm2025": {
+  "doi": "10.48550/arXiv.2507.22239",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Large Language Model-Based Framework for Explainable Cyberattack Detection in Automatic Generation Control Systems",
+  "venue": "arXiv",
+  "year": 2025,
+  "first_author": "Sharshar"
+ },
+ "emscyber2025": {
+  "doi": "10.48550/arXiv.2508.10044",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Large Language Models for Power System Security: A Novel Multi-Modal Approach for Anomaly Detection in Energy Management Systems",
+  "venue": "arXiv",
+  "year": 2025,
+  "first_author": "Zaboli"
+ },
+ "elecbench2024": {
+  "doi": "10.48550/arXiv.2407.05365",
+  "status": "verified",
+  "type": "preprint",
+  "title": "ElecBench: a Power Dispatch Evaluation Benchmark for Large Language Models",
+  "venue": "arXiv",
+  "year": 2024,
+  "first_author": "Zhou"
+ },
+ "pshallu2026": {
+  "doi": "10.48550/arXiv.2611.22012",
+  "status": "verified",
+  "type": "preprint",
+  "title": "PS-HalluBench: Taxonomy-Driven Benchmarking of LLM Hallucinations in Power Systems",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Chowdhury"
+ },
+ "codegen2026": {
+  "doi": "10.48550/arXiv.2605.31478",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Knowledge boundary probing and demand-guided intervention for LLM-based power system code generation",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Wu"
+ },
+ "llmfault2024": {
+  "doi": "10.48550/arXiv.2407.08836",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Fault Diagnosis in Power Grids with Large Language Model",
+  "venue": "arXiv",
+  "year": 2024,
+  "first_author": "Jing"
+ },
+ "gridmindagent2026": {
+  "doi": "10.48550/arXiv.2602.20683",
+  "status": "verified",
+  "type": "preprint",
+  "title": "Grid-Mind: An LLM-Orchestrated Multi-Fidelity Agent for Automated Connection Impact Assessment",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "Shamseldein"
+ },
+ "pfagent2026": {
+  "doi": "10.48550/arXiv.2604.10846",
+  "status": "verified",
+  "type": "preprint",
+  "title": "PFAgent: A Tractable and Self-Evolving Power-Flow Agent for Interactive Grid Analysis",
+  "venue": "arXiv",
+  "year": 2026,
+  "first_author": "She"
+ },
+ "majumder2024": {
+  "doi": "10.1016/j.joule.2024.05.009",
+  "status": "verified (title search)",
+  "type": "journal-article",
+  "title": "Exploring the capabilities and limitations of large language models in the electric energy sector",
+  "venue": "Joule",
+  "year": 2024,
+  "first_author": "Majumder"
+ },
+ "iec62443": {
+  "status": "standard/web record (no DOI)",
+  "author": "{International Electrotechnical Commission}",
+  "title": "{IEC} 62443: Security for industrial automation and control systems (series)",
+  "howpublished": "IEC, Geneva",
+  "year": "2024",
+  "note": "Available at https://webstore.iec.ch, accessed 1 December 2026"
+ },
+ "iec62351": {
+  "status": "standard/web record (no DOI)",
+  "author": "{International Electrotechnical Commission}",
+  "title": "{IEC} 62351: Power systems management and associated information exchange -- Data and communications security (series)",
+  "howpublished": "IEC, Geneva",
+  "year": "2023",
+  "note": "Available at https://webstore.iec.ch, accessed 1 December 2026"
+ },
+ "nerccip": {
+  "status": "standard/web record (no DOI)",
+  "author": "{North American Electric Reliability Corporation}",
+  "title": "Critical Infrastructure Protection ({CIP}) Reliability Standards {CIP-002} to {CIP-014}",
+  "howpublished": "NERC, Atlanta, GA",
+  "year": "2025",
+  "note": "Available at https://www.nerc.com/pa/Stand/Pages/ReliabilityStandards.aspx, accessed 1 December 2026"
+ },
+ "iso27001": {
+  "status": "standard/web record (no DOI)",
+  "author": "{International Organization for Standardization}",
+  "title": "{ISO/IEC} 27001:2022 Information security, cybersecurity and privacy protection -- Information security management systems -- Requirements",
+  "howpublished": "ISO, Geneva",
+  "year": "2022",
+  "note": "Available at https://www.iso.org/standard/27001, accessed 1 December 2026"
+ },
+ "openalex": {
+  "status": "verified",
+  "author": "Priem, Jason and Piwowar, Heather and Orr, Richard",
+  "title": "{OpenAlex}: A fully-open index of scholarly works, authors, venues, institutions, and concepts",
+  "howpublished": "arXiv preprint arXiv:2205.01833",
+  "year": "2022",
+  "doi": "10.48550/arXiv.2205.01833"
+ }
+}

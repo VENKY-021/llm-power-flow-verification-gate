@@ -1,0 +1,38 @@
+{
+ "n": 80,
+ "tp": 31,
+ "fp": 9,
+ "fn": 2,
+ "tn": 38,
+ "precision_included": 0.775,
+ "npv_excluded": 0.95,
+ "agreement": 0.8625,
+ "kappa": 0.7250000000000001,
+ "core_n": 884,
+ "core_manual": {
+  "sample": 30,
+  "eligible": 25,
+  "precision_core": 0.8333333333333334,
+  "baseline": {
+   "manual_score2_share": 0.24,
+   "manual_ge1_share": 0.84,
+   "auto_score2_share": 0.4,
+   "exact_agreement": 0.24,
+   "within_one": 0.84
+  },
+  "physical": {
+   "manual_score2_share": 0.2,
+   "manual_ge1_share": 0.4,
+   "auto_score2_share": 0.32,
+   "exact_agreement": 0.52,
+   "within_one": 0.92
+  },
+  "repro": {
+   "manual_score2_share": 0.08,
+   "manual_ge1_share": 0.2,
+   "auto_score2_share": 0.04,
+   "exact_agreement": 0.76,
+   "within_one": 1.0
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"t": "2026-12-02T21:20:04", "model": "deepseekv4.1-flash-1017", "tag": "run", "effort": "low", "prompt_tokens": 999, "cached_tokens": 768, "completion_tokens": 32000, "reasoning_tokens": 32000, "cost_inr": 2.08084268, "finish": "length"}

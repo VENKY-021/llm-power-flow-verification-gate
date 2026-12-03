@@ -1,0 +1,106 @@
+"""Write latex/macros_auto.tex: every number quoted in the manuscript, generated from results/*.json.
+usage: python make_macros.py"""
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R = lambda f: json.load(open(os.path.join(ROOT, 'results', f), encoding='utf-8'))
+M = {}
+
+
+def pct(x, d=0):
+    return f'{100 * x:.{d}f}'
+
+
+def lit():
+    P, C, S, L = R('lit_prisma.json'), R('lit_screen_check.json'), R('lit_summary.json'), R('lit_search_log.json')
+    M['LitDate'] = '1~December~2026'
+    M['LitIdentified'] = f'{P["identified"]:,}'.replace(',', '{,}')
+    M['LitDup'] = str(P['duplicates_removed'])
+    M['LitPreRemoved'] = str(list(P['removed_before_screening'].values())[0])
+    M['LitScreened'] = f'{P["screened"]:,}'.replace(',', '{,}')
+    ex = P['excluded_screening']
+    M['LitExclTotal'] = str(sum(ex.values()))
+    M['LitExclNotPower'] = str(ex.get('not an electric power system application', 0))
+    M['LitExclOff'] = str(ex.get('off-scope use of "power"/AI energy use', 0))
+    M['LitExclNoAI'] = str(ex.get('generative/LLM/agent technology not central', 0))
+    M['LitIncluded'] = f'{P["included"]:,}'.replace(',', '{,}')
+    M['LitEmpirical'] = f'{P["empirical"]:,}'.replace(',', '{,}')
+    M['LitCore'] = str(C['core_n'])
+    M['LitScreenN'] = str(C['n'])
+    M['LitScreenPrec'] = pct(C['precision_included'], 1)
+    M['LitScreenNPV'] = pct(C['npv_excluded'], 1)
+    M['LitScreenKappa'] = f'{C["kappa"]:.2f}'
+    cm = C['core_manual']
+    M['LitCoreSample'] = str(cm['sample'])
+    M['LitCoreElig'] = str(cm['eligible'])
+    M['LitCorePrec'] = pct(cm['precision_core'], 0)
+    for k, n in (('baseline', 'Base'), ('physical', 'Phys'), ('repro', 'Repro')):
+        M[f'LitMan{n}'] = pct(cm[k]['manual_score2_share'], 0)
+        M[f'LitMan{n}Any'] = pct(cm[k]['manual_ge1_share'], 0)
+        lo, hi = S['manual'][k]['ci2']
+        M[f'LitMan{n}CI'] = f'{pct(lo, 0)}--{pct(hi, 0)}'
+        M[f'LitAuto{n}'] = pct(S[f'core_auto_{k}_2'], 0)
+        M[f'LitAgree{n}'] = pct(cm[k]['exact_agreement'], 0)
+    by = S['by_year']
+    M['LitShareRecent'] = pct(S['share_2025_26'], 0)
+    M['LitYearTwentyThree'] = str(by.get('2023', 0))
+    M['LitYearTwentySix'] = f'{by.get("2026", 0):,}'.replace(',', '{,}')
+    M['LitYearTwentyFive'] = str(by.get('2025', 0))
+    t = S['tech']
+    M['LitTechLLM'] = f'{t.get("LLM (prompting / fine-tuning)", 0):,}'.replace(',', '{,}')
+    M['LitTechAgent'] = str(t.get('Agent / agentic', 0))
+    M['LitTechRAG'] = str(t.get('Retrieval-augmented', 0))
+    M['LitTechFM'] = str(t.get('Foundation / time-series model', 0))
+    M['LitTechGen'] = str(t.get('Generative (GAN/VAE/diffusion)', 0))
+    a = S['app']
+    for k, n in (('Operation / dispatch / OPF', 'Op'), ('Knowledge / documents / QA', 'Know'), ('Simulation / code generation', 'Sim'),
+                 ('Forecasting', 'Fore'), ('Fault diagnosis / protection', 'Fault'), ('Cybersecurity', 'Cyber'),
+                 ('Maintenance / asset monitoring', 'Maint'), ('Planning / design', 'Plan'), ('Markets / customers', 'Mkt'),
+                 ('EV / storage / microgrid', 'EV')):
+        M[f'LitApp{n}'] = f'{a.get(k, 0):,}'.replace(',', '{,}')
+    g = S['gen']
+    M['LitGenRen'] = str(g.get('Renewable', 0))
+    M['LitGenConv'] = str(g.get('Conventional / thermal / nuclear', 0))
+    k = S['kind']
+    M['LitPreprint'] = str(k.get('preprint', 0))
+    M['LitPreprintPct'] = pct(k.get('preprint', 0) / S['n_included'], 0)
+    M['LitCorePreprintPct'] = pct(S['core_kind'].get('preprint', 0) / S['n_core'], 0)
+
+
+def words(text):
+    import re
+    t = re.sub(r'(?s)\\begin\{(table|figure)\}.*?\\end\{\1\}', ' ', text)
+    t = re.sub(r'%.*', ' ', t)
+    t = re.sub(r'\\(cite|ref|eqref|label|input|tabbody)\{[^}]*\}', ' ', t)
+    t = re.sub(r'\\[A-Za-z]+\*?(\[[^\]]*\])?', ' ', t)
+    t = re.sub(r'\$[^$]*\$', ' x ', t)
+    t = re.sub(r'[{}\\~]', ' ', t)
+    return len([w for w in t.split() if re.search(r'[A-Za-z0-9]', w)])
+
+
+def wordcount():
+    tex = os.path.join(ROOT, 'latex')
+    body = ['sec_intro', 'sec_method', 'sec_related', 'sec_taxonomy', 'sec_applications', 'sec_cyber', 'sec_eval',
+            'sec_res_review', 'sec_res_e1', 'sec_res_e2', 'sec_res_e2_llm', 'sec_res_disc', 'sec_roadmap', 'sec_concl']
+    n = sum(words(open(os.path.join(tex, b + '.tex'), encoding='utf-8').read()) for b in body)
+    M['WordCount'] = f'{round(n, -1):,}'.replace(',', '{,}')
+    M['AbstractWords'] = str(words(open(os.path.join(tex, 'abstract.tex'), encoding='utf-8').read()))
+
+
+def main():
+    lit()
+    if os.path.exists(os.path.join(ROOT, 'latex', 'sec_intro.tex')):   # word count needs the manuscript source
+        wordcount()
+    for f, fn in (('e1_summary.json', 'e1'), ('e2_summary.json', 'e2')):
+        if os.path.exists(os.path.join(ROOT, 'results', f)):
+            M.update(R(f)['macros'])
+    with open(os.path.join(ROOT, 'latex', 'macros_auto.tex'), 'w', encoding='utf-8') as fh:
+        fh.write('% generated by scripts/make_macros.py from results/*.json -- do not edit\n')
+        for k in sorted(M):
+            fh.write(f'\\newcommand{{\\{k}}}{{{M[k]}}}\n')
+    print(len(M), 'macros')
+
+
+if __name__ == '__main__':
+    main()

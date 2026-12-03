@@ -1,0 +1,14 @@
+{
+ "date_executed": "2026-12-01",
+ "period": [
+  "2019-01-01",
+  "2026-11-30"
+ ],
+ "queries": {
+  "Q1": {
+   "database": "OpenAlex (title and abstract)",
+   "query": "(\"large language model\" OR \"large language models\" OR LLM OR LLMs OR \"generative AI\" OR \"generative artificial intelligence\" OR ChatGPT OR GPT-4 OR \"foundation model\" OR \"agentic AI\" OR \"AI agent\" OR \"AI agents\" OR \"LLM agent\" OR \"LLM-based agent\") AND (\"power system\" OR \"power systems\" OR \"power grid\" OR \"electric grid\" OR \"smart grid\" OR \"power distribution\" OR \"distribution network\" OR \"transmission network\" OR \"power flow\" OR \"electricity grid\" OR \"energy system\" OR \"renewable energy\" OR substation OR \"power engineering\")",
+   "n": 3347
+  }
+ }
+}

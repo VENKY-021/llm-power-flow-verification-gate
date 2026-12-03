@@ -1,0 +1,538 @@
+[
+ {
+  "id": "case14-0",
+  "case": "case14",
+  "n_bus": 14,
+  "spec": {
+   "kind": "none",
+   "scale": 1.1,
+   "expected_load_p_mw": 284.90000000000003,
+   "expected_load_q_mvar": 80.85000000000001,
+   "n_lines_in_service": 15
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.100.",
+  "ref": {
+   "v_min_pu": 1.0099999999999998,
+   "v_min_bus": 2,
+   "p_loss_mw": 16.647932223858177,
+   "max_flow_line": 0,
+   "max_flow_mw": 177.4213060726468,
+   "n_v_viol": 7
+  }
+ },
+ {
+  "id": "case14-1",
+  "case": "case14",
+  "n_bus": 14,
+  "spec": {
+   "kind": "line_out",
+   "scale": 1.029,
+   "line": 1,
+   "expected_load_p_mw": 266.511,
+   "expected_load_q_mvar": 75.63149999999997,
+   "n_lines_in_service": 14
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.029. Line 1 (pandapower line index) is out of service.",
+  "ref": {
+   "v_min_pu": 1.005420371643848,
+   "v_min_bus": 4,
+   "p_loss_mw": 22.450347937776158,
+   "max_flow_line": 0,
+   "max_flow_mw": 248.96134790951052,
+   "n_v_viol": 7
+  }
+ },
+ {
+  "id": "case14-2",
+  "case": "case14",
+  "n_bus": 14,
+  "spec": {
+   "kind": "load_add",
+   "scale": 0.863,
+   "bus": 4,
+   "dp_mw": 39.21,
+   "dq_mvar": 11.76,
+   "expected_load_p_mw": 262.727,
+   "expected_load_q_mvar": 75.1905,
+   "n_lines_in_service": 15
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.863. An additional load of 39.21 MW and 11.76 Mvar is connected at bus 4.",
+  "ref": {
+   "v_min_pu": 1.0100000000000002,
+   "v_min_bus": 2,
+   "p_loss_mw": 13.140933505525524,
+   "max_flow_line": 0,
+   "max_flow_mw": 155.8564479022309,
+   "n_v_viol": 9
+  }
+ },
+ {
+  "id": "case14-3",
+  "case": "case14",
+  "n_bus": 14,
+  "spec": {
+   "kind": "none",
+   "scale": 1.029,
+   "expected_load_p_mw": 266.511,
+   "expected_load_q_mvar": 75.63149999999997,
+   "n_lines_in_service": 15
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.029.",
+  "ref": {
+   "v_min_pu": 1.01,
+   "v_min_bus": 2,
+   "p_loss_mw": 14.295213043663292,
+   "max_flow_line": 0,
+   "max_flow_mw": 162.80433587168682,
+   "n_v_viol": 7
+  }
+ },
+ {
+  "id": "case14-4",
+  "case": "case14",
+  "n_bus": 14,
+  "spec": {
+   "kind": "line_out",
+   "scale": 1.087,
+   "line": 13,
+   "expected_load_p_mw": 281.53299999999996,
+   "expected_load_q_mvar": 79.89449999999998,
+   "n_lines_in_service": 14
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.087. Line 13 (pandapower line index) is out of service.",
+  "ref": {
+   "v_min_pu": 1.01,
+   "v_min_bus": 2,
+   "p_loss_mw": 16.211444552789605,
+   "max_flow_line": 0,
+   "max_flow_mw": 174.7474518461709,
+   "n_v_viol": 7
+  }
+ },
+ {
+  "id": "case14-5",
+  "case": "case14",
+  "n_bus": 14,
+  "spec": {
+   "kind": "load_add",
+   "scale": 1.056,
+   "bus": 13,
+   "dp_mw": 15.7,
+   "dq_mvar": 4.71,
+   "expected_load_p_mw": 289.20399999999995,
+   "expected_load_q_mvar": 82.32600000000001,
+   "n_lines_in_service": 15
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.056. An additional load of 15.70 MW and 4.71 Mvar is connected at bus 13.",
+  "ref": {
+   "v_min_pu": 1.0061380526817068,
+   "v_min_bus": 13,
+   "p_loss_mw": 17.923980989383608,
+   "max_flow_line": 0,
+   "max_flow_mw": 180.38716862599208,
+   "n_v_viol": 6
+  }
+ },
+ {
+  "id": "case30-0",
+  "case": "case30",
+  "n_bus": 30,
+  "spec": {
+   "kind": "none",
+   "scale": 1.133,
+   "expected_load_p_mw": 214.36360000000002,
+   "expected_load_q_mvar": 121.4576,
+   "n_lines_in_service": 41
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.133.",
+  "ref": {
+   "v_min_pu": 0.9527714542819641,
+   "v_min_bus": 7,
+   "p_loss_mw": 3.6384038891549464,
+   "max_flow_line": 15,
+   "max_flow_mw": 36.999999999936435,
+   "n_v_viol": 0
+  }
+ },
+ {
+  "id": "case30-1",
+  "case": "case30",
+  "n_bus": 30,
+  "spec": {
+   "kind": "line_out",
+   "scale": 0.958,
+   "line": 5,
+   "expected_load_p_mw": 181.2536,
+   "expected_load_q_mvar": 102.6976,
+   "n_lines_in_service": 40
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.958. Line 5 (pandapower line index) is out of service.",
+  "ref": {
+   "v_min_pu": 0.9542497727815761,
+   "v_min_bus": 7,
+   "p_loss_mw": 2.504157446039207,
+   "max_flow_line": 15,
+   "max_flow_mw": 36.999999999958185,
+   "n_v_viol": 0
+  }
+ },
+ {
+  "id": "case30-2",
+  "case": "case30",
+  "n_bus": 30,
+  "spec": {
+   "kind": "load_add",
+   "scale": 1.027,
+   "bus": 22,
+   "dp_mw": 18.83,
+   "dq_mvar": 5.65,
+   "expected_load_p_mw": 213.1384,
+   "expected_load_q_mvar": 115.7444,
+   "n_lines_in_service": 41
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.027. An additional load of 18.83 MW and 5.65 Mvar is connected at bus 22.",
+  "ref": {
+   "v_min_pu": 0.9569707951158326,
+   "v_min_bus": 7,
+   "p_loss_mw": 3.462341202482638,
+   "max_flow_line": 15,
+   "max_flow_mw": 36.99999999997118,
+   "n_v_viol": 0
+  }
+ },
+ {
+  "id": "case30-3",
+  "case": "case30",
+  "n_bus": 30,
+  "spec": {
+   "kind": "none",
+   "scale": 1.127,
+   "expected_load_p_mw": 213.2284,
+   "expected_load_q_mvar": 120.81440000000002,
+   "n_lines_in_service": 41
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.127.",
+  "ref": {
+   "v_min_pu": 0.9531334691659833,
+   "v_min_bus": 7,
+   "p_loss_mw": 3.5750078460570363,
+   "max_flow_line": 15,
+   "max_flow_mw": 36.999999999939966,
+   "n_v_viol": 0
+  }
+ },
+ {
+  "id": "case30-4",
+  "case": "case30",
+  "n_bus": 30,
+  "spec": {
+   "kind": "line_out",
+   "scale": 1.111,
+   "line": 5,
+   "expected_load_p_mw": 210.20119999999997,
+   "expected_load_q_mvar": 119.0992,
+   "n_lines_in_service": 40
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.111. Line 5 (pandapower line index) is out of service.",
+  "ref": {
+   "v_min_pu": 0.9427955852724188,
+   "v_min_bus": 7,
+   "p_loss_mw": 4.065710437104913,
+   "max_flow_line": 6,
+   "max_flow_mw": 45.619525577556544,
+   "n_v_viol": 1
+  }
+ },
+ {
+  "id": "case30-5",
+  "case": "case30",
+  "n_bus": 30,
+  "spec": {
+   "kind": "load_add",
+   "scale": 1.142,
+   "bus": 13,
+   "dp_mw": 16.74,
+   "dq_mvar": 5.02,
+   "expected_load_p_mw": 232.80639999999994,
+   "expected_load_q_mvar": 127.44239999999998,
+   "n_lines_in_service": 41
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.142. An additional load of 16.74 MW and 5.02 Mvar is connected at bus 13.",
+  "ref": {
+   "v_min_pu": 0.9452688014247896,
+   "v_min_bus": 13,
+   "p_loss_mw": 5.111703196279082,
+   "max_flow_line": 0,
+   "max_flow_mw": 41.51280214212987,
+   "n_v_viol": 2
+  }
+ },
+ {
+  "id": "case39-0",
+  "case": "case39",
+  "n_bus": 39,
+  "spec": {
+   "kind": "none",
+   "scale": 0.898,
+   "expected_load_p_mw": 5616.29854,
+   "expected_load_q_mvar": 1245.6158,
+   "n_lines_in_service": 35
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.898.",
+  "ref": {
+   "v_min_pu": 0.982,
+   "v_min_bus": 30,
+   "p_loss_mw": 49.54641072679586,
+   "max_flow_line": 26,
+   "max_flow_mw": 618.104163873116,
+   "n_v_viol": 7
+  }
+ },
+ {
+  "id": "case39-1",
+  "case": "case39",
+  "n_bus": 39,
+  "spec": {
+   "kind": "line_out",
+   "scale": 1.026,
+   "line": 8,
+   "expected_load_p_mw": 6416.83998,
+   "expected_load_q_mvar": 1423.1646,
+   "n_lines_in_service": 34
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.026. Line 8 (pandapower line index) is out of service.",
+  "ref": {
+   "v_min_pu": 0.982,
+   "v_min_bus": 30,
+   "p_loss_mw": 49.918685260038785,
+   "max_flow_line": 10,
+   "max_flow_mw": 906.3734548914356,
+   "n_v_viol": 2
+  }
+ },
+ {
+  "id": "case39-2",
+  "case": "case39",
+  "n_bus": 39,
+  "spec": {
+   "kind": "load_add",
+   "scale": 0.939,
+   "bus": 27,
+   "dp_mw": 30.55,
+   "dq_mvar": 9.16,
+   "expected_load_p_mw": 5903.271970000001,
+   "expected_load_q_mvar": 1311.6469000000002,
+   "n_lines_in_service": 35
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.939. An additional load of 30.55 MW and 9.16 Mvar is connected at bus 27.",
+  "ref": {
+   "v_min_pu": 0.982,
+   "v_min_bus": 30,
+   "p_loss_mw": 44.953230804148916,
+   "max_flow_line": 26,
+   "max_flow_mw": 613.7236882989451,
+   "n_v_viol": 6
+  }
+ },
+ {
+  "id": "case39-3",
+  "case": "case39",
+  "n_bus": 39,
+  "spec": {
+   "kind": "none",
+   "scale": 0.989,
+   "expected_load_p_mw": 6185.43347,
+   "expected_load_q_mvar": 1371.8419000000001,
+   "n_lines_in_service": 35
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.989.",
+  "ref": {
+   "v_min_pu": 0.982,
+   "v_min_bus": 30,
+   "p_loss_mw": 43.841112378858654,
+   "max_flow_line": 26,
+   "max_flow_mw": 608.3813467742806,
+   "n_v_viol": 7
+  }
+ },
+ {
+  "id": "case39-4",
+  "case": "case39",
+  "n_bus": 39,
+  "spec": {
+   "kind": "line_out",
+   "scale": 1.117,
+   "line": 28,
+   "expected_load_p_mw": 6985.97491,
+   "expected_load_q_mvar": 1549.3907,
+   "n_lines_in_service": 34
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.117. Line 28 (pandapower line index) is out of service.",
+  "ref": {
+   "v_min_pu": 0.9594819322353138,
+   "v_min_bus": 6,
+   "p_loss_mw": 54.708283593063214,
+   "max_flow_line": 26,
+   "max_flow_mw": 931.6297427397924,
+   "n_v_viol": 1
+  }
+ },
+ {
+  "id": "case39-5",
+  "case": "case39",
+  "n_bus": 39,
+  "spec": {
+   "kind": "load_add",
+   "scale": 1.148,
+   "bus": 20,
+   "dp_mw": 17.28,
+   "dq_mvar": 5.18,
+   "expected_load_p_mw": 7197.1360399999985,
+   "expected_load_q_mvar": 1597.5708,
+   "n_lines_in_service": 35
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.148. An additional load of 17.28 MW and 5.18 Mvar is connected at bus 20.",
+  "ref": {
+   "v_min_pu": 0.9443595601918428,
+   "v_min_bus": 6,
+   "p_loss_mw": 54.55051027804741,
+   "max_flow_line": 8,
+   "max_flow_mw": 1034.264917420297,
+   "n_v_viol": 3
+  }
+ },
+ {
+  "id": "case118-0",
+  "case": "case118",
+  "n_bus": 118,
+  "spec": {
+   "kind": "none",
+   "scale": 0.944,
+   "expected_load_p_mw": 4004.4480000000003,
+   "expected_load_q_mvar": 1357.472,
+   "n_lines_in_service": 173
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.944.",
+  "ref": {
+   "v_min_pu": 0.9430000000000001,
+   "v_min_bus": 75,
+   "p_loss_mw": 120.2431949480508,
+   "max_flow_line": 7,
+   "max_flow_mw": 449.9999999005018,
+   "n_v_viol": 2
+  }
+ },
+ {
+  "id": "case118-1",
+  "case": "case118",
+  "n_bus": 118,
+  "spec": {
+   "kind": "line_out",
+   "scale": 0.917,
+   "line": 124,
+   "expected_load_p_mw": 3889.914,
+   "expected_load_q_mvar": 1318.6460000000004,
+   "n_lines_in_service": 172
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.917. Line 124 (pandapower line index) is out of service.",
+  "ref": {
+   "v_min_pu": 0.9430000000000001,
+   "v_min_bus": 75,
+   "p_loss_mw": 120.63544863574248,
+   "max_flow_line": 7,
+   "max_flow_mw": 449.99999990050173,
+   "n_v_viol": 2
+  }
+ },
+ {
+  "id": "case118-2",
+  "case": "case118",
+  "n_bus": 118,
+  "spec": {
+   "kind": "load_add",
+   "scale": 1.108,
+   "bus": 21,
+   "dp_mw": 35.73,
+   "dq_mvar": 10.72,
+   "expected_load_p_mw": 4735.866,
+   "expected_load_q_mvar": 1604.0240000000001,
+   "n_lines_in_service": 173
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.108. An additional load of 35.73 MW and 10.72 Mvar is connected at bus 21.",
+  "ref": {
+   "v_min_pu": 0.9367449726516417,
+   "v_min_bus": 20,
+   "p_loss_mw": 184.89635704720502,
+   "max_flow_line": 7,
+   "max_flow_mw": 449.99999990050117,
+   "n_v_viol": 6
+  }
+ },
+ {
+  "id": "case118-3",
+  "case": "case118",
+  "n_bus": 118,
+  "spec": {
+   "kind": "none",
+   "scale": 0.881,
+   "expected_load_p_mw": 3737.2019999999998,
+   "expected_load_q_mvar": 1266.8780000000002,
+   "n_lines_in_service": 173
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.881.",
+  "ref": {
+   "v_min_pu": 0.943,
+   "v_min_bus": 75,
+   "p_loss_mw": 113.61638688406887,
+   "max_flow_line": 7,
+   "max_flow_mw": 449.9999999005016,
+   "n_v_viol": 2
+  }
+ },
+ {
+  "id": "case118-4",
+  "case": "case118",
+  "n_bus": 118,
+  "spec": {
+   "kind": "line_out",
+   "scale": 0.937,
+   "line": 102,
+   "expected_load_p_mw": 3974.754,
+   "expected_load_q_mvar": 1347.4060000000002,
+   "n_lines_in_service": 172
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 0.937. Line 102 (pandapower line index) is out of service.",
+  "ref": {
+   "v_min_pu": 0.9430000000000004,
+   "v_min_bus": 75,
+   "p_loss_mw": 119.1139128133189,
+   "max_flow_line": 7,
+   "max_flow_mw": 449.9999999005021,
+   "n_v_viol": 3
+  }
+ },
+ {
+  "id": "case118-5",
+  "case": "case118",
+  "n_bus": 118,
+  "spec": {
+   "kind": "load_add",
+   "scale": 1.06,
+   "bus": 81,
+   "dp_mw": 23.16,
+   "dq_mvar": 6.95,
+   "expected_load_p_mw": 4519.679999999999,
+   "expected_load_q_mvar": 1531.2300000000002,
+   "n_lines_in_service": 173
+  },
+  "text": "All loads (active and reactive) are scaled by a factor of 1.060. An additional load of 23.16 MW and 6.95 Mvar is connected at bus 81.",
+  "ref": {
+   "v_min_pu": 0.9430000000000001,
+   "v_min_bus": 75,
+   "p_loss_mw": 156.2882993269823,
+   "max_flow_line": 7,
+   "max_flow_mw": 449.9999999005016,
+   "n_v_viol": 4
+  }
+ }
+]
